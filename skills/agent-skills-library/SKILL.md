@@ -29,7 +29,7 @@ An index (not a mirror) of agent skills: the owner's starred skills
 plus star skills selected from across GitHub, organized into
 20 capability categories with quality gates (stars/forks, recent
 maintenance, license and security review). Data: `data/top20.json`
-(248 entries, 20 categories). Copyright and licenses of listed
+(263 Top20 entries / 20 categories + 294 focus entries / 7 categories). Copyright and licenses of listed
 third-party skills stay with their original authors; this repository
 only links upstream.
 
@@ -44,7 +44,7 @@ only links upstream.
    principle as your own skill instead. High-risk items need your
    user's decision.
 3. If your user wants a visual panel, a runnable single-file
-   dashboard is included (`app/dashboard.html`) and you may build or
+   dashboard is included (`app/dashboard.html`; the installed skill folder also carries `dashboard.html` and `data/top20.json` so it works offline on its own) and you may build or
    present a panel in your host environment. If they did not ask,
    do not build one.
 4. If your user wants the index kept current or usage tracked,

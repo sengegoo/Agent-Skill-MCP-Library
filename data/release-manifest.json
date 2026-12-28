@@ -1,6 +1,6 @@
 {
-  "version": "V0.1",
-  "build": "001",
+  "version": "V0.2",
+  "build": "002",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -30,15 +30,15 @@
   "files": [
     {
       "path": ".cursor/rules/agent-skills-library.mdc",
-      "sha256": "cc7be5527b00edf7a3f8730e60480457704210502f77086f2cf806ecd61e6ebe"
+      "sha256": "d199b90de44d8eb7cfede19b3cc839bfe234c6336cba3a844c403555c25fba83"
     },
     {
       "path": ".github/CONTRIBUTING.md",
-      "sha256": "00710eb2ac92c169a683f651d6798ae89a36b2a4e5b1ffa7a2ba2fcce73c2bf1"
+      "sha256": "ce960663afce5fb24cb6ce8efa732ed0875715d2728b7c2253a630c9c08d3d4d"
     },
     {
       "path": ".github/muse-instructions.md",
-      "sha256": "2afbdf1a03f7d170a5a08c1e68b15debeb7de79644c52c0cff67b047b29020ce"
+      "sha256": "aae9a23507a521196746669c80b2e2df2263415e93820be81701f24a7fe34ec2"
     },
     {
       "path": ".gitignore",
@@ -54,7 +54,7 @@
     },
     {
       "path": "GEMINI.md",
-      "sha256": "2afbdf1a03f7d170a5a08c1e68b15debeb7de79644c52c0cff67b047b29020ce"
+      "sha256": "aae9a23507a521196746669c80b2e2df2263415e93820be81701f24a7fe34ec2"
     },
     {
       "path": "LICENSE",
@@ -62,23 +62,23 @@
     },
     {
       "path": "README.md",
-      "sha256": "7aa6806f933dd6866bfb368deb00b42128156c9ec310cb868feed6af14b89ace"
+      "sha256": "9559f0f858b7ed99aec2e1c9d00da741af992895697a5f89c5e71e7e6f4e072a"
     },
     {
       "path": "SKILL.md",
-      "sha256": "6cdfc254ae5be7976b780388bae0b467cdf997adda170b2236e9cc2346b11b97"
+      "sha256": "f35d585a1385216ebc46233408ea52e130a6e37431a9b0b05946270bacf98e8b"
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "95e3b2a341f0e0feea5d910d5087d6073b7ace43377d2177210e006c255c929b"
+      "sha256": "7348d2617b93c10228d8ae6f2d8ae17e128e5c8dd7ac694a1cd3971bf757258c"
     },
     {
       "path": "assets/preview.svg",
-      "sha256": "a7b37df5964bc24a5f3998fade7b6ae26f9567c9128c1d21595c542ad46866e4"
+      "sha256": "dae332b698ede394c026c06e0cc7e2e9819f2e1c9f49f6b9dc4497da31cc6383"
     },
     {
       "path": "data/manifest.json",
-      "sha256": "9838a573d5fcf46762525024bf1a04780c326b515b836e044d690648d0f52142"
+      "sha256": "379013da96d60f35c3e2b2ac90751fca490d3f785385a89070d83cd4c185a9ac"
     },
     {
       "path": "data/top20.json",
@@ -90,11 +90,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "f5cf1bd9b27acb6cf22af3aff040d469c54a952f8c0d2abaf8548a80249d0f1e"
+      "sha256": "37b1ece65c78afecc7e1e0f633959134078a4ae1119b57775dd48cb1a9eff828"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "527e754aadfb367df351742a526bc6406dce0a3f082db7b292b4b485f9d5c0bd"
+      "sha256": "2c938c66e35fb5b467b5ad8b381c5c2bdb0ba063789922d1aed63ceac72451d4"
     },
     {
       "path": "docs/devices/android.md",
@@ -154,7 +154,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "950d5aea4cc4cc2dd36a9cada332fdb7241edee80d53a9fbfebdcc3764d9a6a6"
+      "sha256": "2e6f597b4f2d01c51696e7552f7d3be21a0db4895d063c043764d50ce703d715"
     },
     {
       "path": "scripts/install.sh",
@@ -170,7 +170,15 @@
     },
     {
       "path": "skills/agent-skills-library/SKILL.md",
-      "sha256": "e273fb8ba89945ee2e322f14c78c404960d2d7b14e54b31d057ca499fd58542c"
+      "sha256": "f35d585a1385216ebc46233408ea52e130a6e37431a9b0b05946270bacf98e8b"
+    },
+    {
+      "path": "skills/agent-skills-library/dashboard.html",
+      "sha256": "7348d2617b93c10228d8ae6f2d8ae17e128e5c8dd7ac694a1cd3971bf757258c"
+    },
+    {
+      "path": "skills/agent-skills-library/data/top20.json",
+      "sha256": "92d1a461ec63d697d885d9e488796c06bcae5636eeb19dd7e0ec5725bff9689b"
     },
     {
       "path": "skills/defect_audit_loop/SKILL.md",

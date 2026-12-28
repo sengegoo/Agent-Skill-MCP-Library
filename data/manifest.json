@@ -1,8 +1,8 @@
 {
   "$schema": "agent-skills-library/manifest/v1",
   "name": "Agent-Skills-Library",
-  "version": "V0.1",
-  "build": "001",
+  "version": "V0.2",
+  "build": "002",
   "channel": "public",
   "license": "MIT",
   "licenseHolder": "AICodeX-Hub",
@@ -27,7 +27,9 @@
     "oneLineInstall": "npx skills add sengegoo/Agent-Skills-Library",
     "media": "media/README.md",
     "agentMatrix": "docs/AGENT-MATRIX.md",
-    "devices": "docs/devices/iphone-ios.md"
+    "devices": "docs/devices/iphone-ios.md",
+    "skillDashboard": "skills/agent-skills-library/dashboard.html",
+    "skillData": "skills/agent-skills-library/data/top20.json"
   },
   "data": {
     "index": "data/top20.json",
@@ -70,6 +72,14 @@
         "image-visual": 50,
         "art-director": 35
       }
+    },
+    "routes": {
+      "route1Top20": 263,
+      "route1Focus": 294,
+      "route2StarredSkills": 82,
+      "route3AllStarred": 246,
+      "quarantineCumulative": 39,
+      "note": "Aggregate counts only; no personal usage data."
     }
   },
   "agents": [

@@ -1,5 +1,13 @@
 # Changelog
 
+## V0.2 build 002 - 2026-12-27
+- Client panel rebuilt: 20-category rail plus art/director focus row,
+  unified deduplicated counts (Top20 + focus - overlap), focus panel
+  (294 / 7), search and 10-language UI, embedded offline snapshot.
+- Installed skill is self-contained: dashboard.html and data/top20.json
+  ship inside skills/agent-skills-library/.
+- Counts templated from data at build time; stale-count assertions added.
+
 ## Repository layout - 2026-12-16
 - Organized by purpose: root keeps README.md, LICENSE, SKILL.md,
   AGENTS.md, CLAUDE.md and .gitignore; app/ (dashboard), assets/

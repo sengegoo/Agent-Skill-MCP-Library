@@ -89,7 +89,7 @@ enable them only with my consent. See the repository README for how to install; 
 
 ## Highlights
 
-- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus IO's own saved skills index (105 skills-class / 468 saved).
+- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus a 294-entry focus expansion (7 categories, target 50 each) and IO's own saved skills index (82 skills-class / 246 saved).
 - **Deployable to mainstream AI Agents** — native Skills directories, send-the-link, or prompt + script; see the deployment table below.
 - **Index only, never a mirror** — upstream links, copyright and licenses stay with original authors, review before installing.
 - **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry. See [Privacy & safety](#privacy).
@@ -150,7 +150,7 @@ Standard setup for the native tier: run `npx skills add sengegoo/Agent-Skills-Li
 
 ## IO's saved skills library (starred) and star skills
 
-This section has two parts with different sources — do not confuse them: **IO's saved skills** are the core skills IO personally starred on GitHub (full index: 105 skill-type entries / 468 saved repositories); **star skills** are the Top 20 per category (263 entries / 20 categories in total) curated from across GitHub against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), and do not imply IO personally saved them.
+This section has two parts with different sources — do not confuse them: **IO's saved skills** are the core skills IO personally starred on GitHub (full index: 82 skill-type entries / 246 saved repositories); **star skills** are the Top 20 per category (263 entries / 20 categories in total) curated from across GitHub against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), and do not imply IO personally saved them.
 
 ### Core skills saved by IO
 

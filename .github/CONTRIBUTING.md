@@ -40,7 +40,7 @@ This repository's own code, documentation, and index are open-sourced under the 
 
 ## Facts come from the repository
 
-Every number in the README or an index entry is something a reader can check: the 248 star-skill entries and 20 categories come from `data/top20.json`, and stars, licenses, and maintenance dates come from the upstream repositories. Usage records only real project data, never invented counts, and a skill that has not been individually tested on an Agent is marked as such.
+Every number in the README or an index entry is something a reader can check: the 263 star-skill entries, 294 focus entries and 20 categories come from `data/top20.json`, and stars, licenses, and maintenance dates come from the upstream repositories. Usage records only real project data, never invented counts, and a skill that has not been individually tested on an Agent is marked as such.
 
 ## Commits and pull requests
 
