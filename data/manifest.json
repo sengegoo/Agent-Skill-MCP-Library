@@ -1,8 +1,8 @@
 {
   "$schema": "agent-skills-library/manifest/v1",
   "name": "Agent-Skills-Library",
-  "version": "V0.2",
-  "build": "002",
+  "version": "V0.3",
+  "build": "001",
   "channel": "public",
   "license": "MIT",
   "licenseHolder": "AICodeX-Hub",
@@ -61,7 +61,7 @@
     },
     "focusExpansion": {
       "index": "data/top20.json#focusExpansion",
-      "entries": 294,
+      "entries": 293,
       "perCategoryTarget": 50,
       "perCategory": {
         "video-production": 50,
@@ -70,12 +70,12 @@
         "voice-audio": 50,
         "text-editing": 38,
         "image-visual": 50,
-        "art-director": 35
+        "art-director": 34
       }
     },
     "routes": {
       "route1Top20": 263,
-      "route1Focus": 294,
+      "route1Focus": 293,
       "route2StarredSkills": 82,
       "route3AllStarred": 246,
       "quarantineCumulative": 39,

@@ -1,6 +1,6 @@
 {
-  "version": "V0.2",
-  "build": "002",
+  "version": "V0.3",
+  "build": "001",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -8,7 +8,7 @@
     "generatedAt": "2026-12-24T10:50:05.128874+00:00"
   },
   "focusExpansion": {
-    "total": 294,
+    "total": 293,
     "categories": 7,
     "generatedAt": "2026-12-25T22:53:47.368280+00:00",
     "perCategory": {
@@ -18,7 +18,7 @@
       "voice-audio": 50,
       "text-editing": 38,
       "image-visual": 50,
-      "art-director": 35
+      "art-director": 34
     }
   },
   "publicOnlyAssets": [
@@ -62,27 +62,27 @@
     },
     {
       "path": "README.md",
-      "sha256": "9559f0f858b7ed99aec2e1c9d00da741af992895697a5f89c5e71e7e6f4e072a"
+      "sha256": "0c000b2634d21889cbbaedb8edf19c3d1ba12ff02c899592167f84f4f5e0fc85"
     },
     {
       "path": "SKILL.md",
-      "sha256": "f35d585a1385216ebc46233408ea52e130a6e37431a9b0b05946270bacf98e8b"
+      "sha256": "e61c173ef15359683cf3a461120fce1ce35c158f134dcec265fd096c72edf366"
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "7348d2617b93c10228d8ae6f2d8ae17e128e5c8dd7ac694a1cd3971bf757258c"
+      "sha256": "5b7150269d6aa0162ac90486c2e7b9d3b0700538fa6bee41a24805a295bbf51d"
     },
     {
       "path": "assets/preview.svg",
-      "sha256": "dae332b698ede394c026c06e0cc7e2e9819f2e1c9f49f6b9dc4497da31cc6383"
+      "sha256": "d0ad37a6e5925d2eee74fd484ebb88c6cc1052980e2faf0fa8e2c1da5f2b8f4d"
     },
     {
       "path": "data/manifest.json",
-      "sha256": "379013da96d60f35c3e2b2ac90751fca490d3f785385a89070d83cd4c185a9ac"
+      "sha256": "d35db283d143c9047c0b5284a72c5cfe70cc37977f3641595c9e4b0eb9e99b38"
     },
     {
       "path": "data/top20.json",
-      "sha256": "92d1a461ec63d697d885d9e488796c06bcae5636eeb19dd7e0ec5725bff9689b"
+      "sha256": "3a694374caf8e64584ac80505edc60627d3b878fb2f64cd53379767589d6c3aa"
     },
     {
       "path": "docs/AGENT-MATRIX.md",
@@ -90,11 +90,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "37b1ece65c78afecc7e1e0f633959134078a4ae1119b57775dd48cb1a9eff828"
+      "sha256": "be68cd9d548579a3cba8754c6f38d8b2c3fa439d01446b66db8cfe303950efe6"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "2c938c66e35fb5b467b5ad8b381c5c2bdb0ba063789922d1aed63ceac72451d4"
+      "sha256": "1eb3411b7b9e7493cde44a8c15fa3553926651a3aa5619d05cea57287015bd4b"
     },
     {
       "path": "docs/devices/android.md",
@@ -154,7 +154,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "2e6f597b4f2d01c51696e7552f7d3be21a0db4895d063c043764d50ce703d715"
+      "sha256": "2899180dc23ba92e9d364e07b74eae137b74efaa136ebf3ae2b133101f050ef2"
     },
     {
       "path": "scripts/install.sh",
@@ -170,15 +170,15 @@
     },
     {
       "path": "skills/agent-skills-library/SKILL.md",
-      "sha256": "f35d585a1385216ebc46233408ea52e130a6e37431a9b0b05946270bacf98e8b"
+      "sha256": "e61c173ef15359683cf3a461120fce1ce35c158f134dcec265fd096c72edf366"
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "7348d2617b93c10228d8ae6f2d8ae17e128e5c8dd7ac694a1cd3971bf757258c"
+      "sha256": "5b7150269d6aa0162ac90486c2e7b9d3b0700538fa6bee41a24805a295bbf51d"
     },
     {
       "path": "skills/agent-skills-library/data/top20.json",
-      "sha256": "92d1a461ec63d697d885d9e488796c06bcae5636eeb19dd7e0ec5725bff9689b"
+      "sha256": "3a694374caf8e64584ac80505edc60627d3b878fb2f64cd53379767589d6c3aa"
     },
     {
       "path": "skills/defect_audit_loop/SKILL.md",

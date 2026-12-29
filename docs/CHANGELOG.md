@@ -1,5 +1,19 @@
 # Changelog
 
+## V0.3 build 001 - 2026-12-29
+- MCP server database: 20-category classification with the same quality
+  gates as Skills (high stars or official publisher, MIT/Apache-2.0,
+  public source, active maintenance, security review; flagged entries
+  quarantined), application-scope mapping per project, and a factory
+  board (planned / building / verifying / needs-you / merged) where
+  nothing merges without evidence.
+- Five-line self-learning loop fused into one QA canvas: purification,
+  active learning, memory, defect review and self-evolution share one
+  architecture with real recorded data; system development log added.
+- Three foundation skills defined: design-principles, project-goals,
+  empirical-research.
+- Focus expansion corrected to 293 / 7 after quarantining one stale
+  entry past the 24-month freshness gate; Top20 stays 263 / 20.
 ## V0.2 build 002 - 2026-12-27
 - Client panel rebuilt: 20-category rail plus art/director focus row,
   unified deduplicated counts (Top20 + focus - overlap), focus panel

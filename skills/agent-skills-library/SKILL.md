@@ -29,7 +29,7 @@ An index (not a mirror) of agent skills: the owner's starred skills
 plus star skills selected from across GitHub, organized into
 20 capability categories with quality gates (stars/forks, recent
 maintenance, license and security review). Data: `data/top20.json`
-(263 Top20 entries / 20 categories + 294 focus entries / 7 categories). Copyright and licenses of listed
+(263 Top20 entries / 20 categories + 293 focus entries / 7 categories). Copyright and licenses of listed
 third-party skills stay with their original authors; this repository
 only links upstream.
 

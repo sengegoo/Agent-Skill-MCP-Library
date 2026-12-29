@@ -89,7 +89,7 @@ enable them only with my consent. See the repository README for how to install; 
 
 ## Highlights
 
-- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus a 294-entry focus expansion (7 categories, target 50 each) and IO's own saved skills index (82 skills-class / 246 saved).
+- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus a 293-entry focus expansion (7 categories, target 50 each) and IO's own saved skills index (82 skills-class / 246 saved).
 - **Deployable to mainstream AI Agents** — native Skills directories, send-the-link, or prompt + script; see the deployment table below.
 - **Index only, never a mirror** — upstream links, copyright and licenses stay with original authors, review before installing.
 - **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry. See [Privacy & safety](#privacy).
