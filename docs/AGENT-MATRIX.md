@@ -10,11 +10,11 @@ third-party installs happen only when the user asks.
 | Agent | Discovery file | Install | Panel | Status |
 |---|---|---|---|---|
 | Muse | `SKILL.md + AGENTS.md` | send repository link | space/panel on request | in use |
-| Claude Code | `CLAUDE.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skills-Library or ~/.claude/skills | dashboard.html | not individually tested |
-| Codex | `AGENTS.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skills-Library or ~/.codex/skills | dashboard.html | not individually tested |
-| Cursor | `.cursor/rules/agent-skills-library.mdc + AGENTS.md` | npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills | dashboard.html | not individually tested |
-| Gemini CLI | `GEMINI.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills | dashboard.html | not individually tested |
-| OpenCode | `AGENTS.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skills-Library or ~/.config/opencode/skills | dashboard.html | not individually tested |
+| Claude Code | `CLAUDE.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.claude/skills | dashboard.html | not individually tested |
+| Codex | `AGENTS.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.codex/skills | dashboard.html | not individually tested |
+| Cursor | `.cursor/rules/agent-skills-library.mdc + AGENTS.md` | npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.muse/skills | dashboard.html | not individually tested |
+| Gemini CLI | `GEMINI.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.muse/skills | dashboard.html | not individually tested |
+| OpenCode | `AGENTS.md + skills/agent-skills-library/SKILL.md` | npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.config/opencode/skills | dashboard.html | not individually tested |
 | GitHub Copilot | `.github/muse-instructions.md + AGENTS.md` | open repository in Copilot-enabled editor | dashboard.html | not individually tested |
 | OpenClaw | `SKILL.md (send link)` | send repository link | host-dependent | not individually tested |
 | Hermes | `SKILL.md (send link)` | send repository link | host-dependent | not individually tested |

@@ -34,7 +34,7 @@
     },
     {
       "path": ".github/CONTRIBUTING.md",
-      "sha256": "d5f77cfc52e4266a65c0f68fbe68a064d565de6527a454efcebd7a53879c5044"
+      "sha256": "00b6862e235e1892edb5641cbb1796d11c6f16d652ab8cbec50047c8f5539ff5"
     },
     {
       "path": ".github/muse-instructions.md",
@@ -62,11 +62,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "c412963a1a5dcd2f8e5c8dafcc6df6e9560ca596c3085cb796b4ca609ef186cc"
+      "sha256": "c360dfc8bae9458e1fc8ded65157f56f29b3c0118c31d57e74f349062c5e49c0"
     },
     {
       "path": "SKILL.md",
-      "sha256": "70cdf717a995b0e85b2a3454ec31bac04ca8241b21d470b1c81058d188f4e0b8"
+      "sha256": "c232386f95202c3c7ac38e73a99214750c1b280daa7b61a03c9c3f0adb310827"
     },
     {
       "path": "app/dashboard.html",
@@ -78,7 +78,7 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "f32b29869831c33954c3dfe8e1e4bc28858a72c46b955691e63b556797b06130"
+      "sha256": "df7ec2678e2c62bc364b2851117576fc22ff49573afdb151a7fe4f3e927966fe"
     },
     {
       "path": "data/top20.json",
@@ -86,7 +86,7 @@
     },
     {
       "path": "docs/AGENT-MATRIX.md",
-      "sha256": "7f71b0cc6b9e0a8dbb1f21784256a224a9d60a9b26235d3d78b663a94cc8faa8"
+      "sha256": "0a20b8463823451fe550e15a42c0592a2f6a706ff8fc1b30d9234c23df294fc6"
     },
     {
       "path": "docs/CHANGELOG.md",
@@ -102,7 +102,7 @@
     },
     {
       "path": "docs/devices/computer.md",
-      "sha256": "c34e131636eff50971d22a21851da192826f6d03cd181abdf76c0e769d91f6ba"
+      "sha256": "23482f863fc46a468af4f7e39a22d1ab64271c3bb3dac74317e5fbe9d617ec9c"
     },
     {
       "path": "docs/devices/gopro-camera.md",
@@ -126,7 +126,7 @@
     },
     {
       "path": "media/README.md",
-      "sha256": "bfb024cfa9e63a56389fd9cd6ceffacc891b40f9d9c47e6b245d8a845b4a812f"
+      "sha256": "73f70ad34453944c04eef62aad9de113e2604f88e78e85777491743c45b17e33"
     },
     {
       "path": "media/poster-core.svg",
@@ -138,7 +138,7 @@
     },
     {
       "path": "media/poster-side-core.svg",
-      "sha256": "0a42dfce05859833a200d2e57e630180c9118b9f1a7ffdf6d7db0ca6399ee5b4"
+      "sha256": "2d4312f24083a4aabf5daadc19ec27c5d1f730c6e76b1b1c26db77e157afb99d"
     },
     {
       "path": "media/poster-side-declaration.svg",
@@ -154,7 +154,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "e3f5408735e17b2a2fa2a4c9c588d7b52de4310eb6b2f61ea8755e0024670995"
+      "sha256": "01b7ce294f162ab129af7dcf4c1f8effc055be003e84fc341d927aaae71572cc"
     },
     {
       "path": "scripts/install.sh",
@@ -162,7 +162,7 @@
     },
     {
       "path": "scripts/subscribe.sh",
-      "sha256": "bf69b34420c4ad298bc6533cbb00c297bb4fbe9bda4f7eb9dd2258d565b6a9ed"
+      "sha256": "6b72d6fec676bd922a8baae8254cfd684f21e3e1ec94ed1237606710becfcdc3"
     },
     {
       "path": "skills/active_learning/SKILL.md",
@@ -170,7 +170,7 @@
     },
     {
       "path": "skills/agent-skills-library/SKILL.md",
-      "sha256": "bf74131f27d21d96b52c93ed1ba5520c38ad3c65b4e5f9ad1c5e6c4a144f8621"
+      "sha256": "d58d5e85cf5dbffc1f14191fae0fb350a9bdbc41df2b667b860fed4ad461133b"
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",

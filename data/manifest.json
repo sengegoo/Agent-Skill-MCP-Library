@@ -1,6 +1,6 @@
 {
   "$schema": "agent-skills-library/manifest/v1",
-  "name": "Agent-Skills-Library",
+  "name": "Agent-Skill-MCP-Library",
   "displayName": "Agent Skill & MCP Library",
   "shortName": "Skill & MCP",
   "version": "V0.3",
@@ -26,7 +26,7 @@
     "dashboard": "app/dashboard.html",
     "install": "scripts/install.sh",
     "subscribe": "scripts/subscribe.sh",
-    "oneLineInstall": "npx skills add sengegoo/Agent-Skills-Library",
+    "oneLineInstall": "npx skills add sengegoo/Agent-Skill-MCP-Library",
     "media": "media/README.md",
     "agentMatrix": "docs/AGENT-MATRIX.md",
     "devices": "docs/devices/iphone-ios.md",
@@ -97,7 +97,7 @@
       "id": "claude-code",
       "name": "Claude Code",
       "discovery": "CLAUDE.md + skills/agent-skills-library/SKILL.md",
-      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.claude/skills",
+      "install": "npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.claude/skills",
       "panel": "dashboard.html",
       "status": "not individually tested"
     },
@@ -105,7 +105,7 @@
       "id": "codex",
       "name": "Codex",
       "discovery": "AGENTS.md + skills/agent-skills-library/SKILL.md",
-      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.codex/skills",
+      "install": "npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.codex/skills",
       "panel": "dashboard.html",
       "status": "not individually tested"
     },
@@ -113,7 +113,7 @@
       "id": "cursor",
       "name": "Cursor",
       "discovery": ".cursor/rules/agent-skills-library.mdc + AGENTS.md",
-      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills",
+      "install": "npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.muse/skills",
       "panel": "dashboard.html",
       "status": "not individually tested"
     },
@@ -121,7 +121,7 @@
       "id": "gemini-cli",
       "name": "Gemini CLI",
       "discovery": "GEMINI.md + skills/agent-skills-library/SKILL.md",
-      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills",
+      "install": "npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.muse/skills",
       "panel": "dashboard.html",
       "status": "not individually tested"
     },
@@ -129,7 +129,7 @@
       "id": "opencode",
       "name": "OpenCode",
       "discovery": "AGENTS.md + skills/agent-skills-library/SKILL.md",
-      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.config/opencode/skills",
+      "install": "npx skills add sengegoo/Agent-Skill-MCP-Library or ~/.config/opencode/skills",
       "panel": "dashboard.html",
       "status": "not individually tested"
     },

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="../media/poster-core.svg" width="49%" alt="Agent Skill & MCP Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="../media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skill-MCP-Library"><img src="../media/poster-core.svg" width="49%" alt="Agent Skill & MCP Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skill-MCP-Library/blob/main/LICENSE"><img src="../media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skill & MCP Library
 
@@ -10,11 +10,11 @@
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | 繁體中文（即将推出）| Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-263-green)](../data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skill-MCP-Library?style=flat)](https://github.com/sengegoo/Agent-Skill-MCP-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skill-MCP-Library?style=flat)](https://github.com/sengegoo/Agent-Skill-MCP-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-263-green)](../data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skill-MCP-Library)](https://github.com/sengegoo/Agent-Skill-MCP-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skill-MCP-Library)](https://github.com/sengegoo/Agent-Skill-MCP-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skill-MCP-Library)](https://github.com/sengegoo/Agent-Skill-MCP-Library/issues)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) [![Demo](https://img.shields.io/badge/demo-iPhone%20video-blue)](#视频演示) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
+[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skill--MCP--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skill-MCP-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skill-MCP-Library/issues) [![Demo](https://img.shields.io/badge/demo-iPhone%20video-blue)](#视频演示) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
-**关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）· 小红书（即将开通）
+**关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skill-MCP-Library) · [Issues](https://github.com/sengegoo/Agent-Skill-MCP-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）· 小红书（即将开通）
 
 [安装](#install) · [部署](#deploy) · [明星技能](#star-skills) · [隐私与安全](#privacy) · [谁说了算](#authority) · [参与贡献](../.github/CONTRIBUTING.md) · [License](#license)
 
@@ -31,7 +31,7 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 > [!NOTE]
 > **初心：** 本项目本身**不侵犯任何隐私、不窃取任何数据**——不收集、不跟踪、无遥测、不向任何地方回传，只是为了提供便携的 Skills，让 AI 和 Agent 方便调用，也让客户在使用中方便管理和观察 Skills；初心也包括学习：让 AI 和 Agent 在使用中学习、沉淀经验。
 >
-> 这个库会随生态一起持续生长。如果你知道值得收录的高质量技能、发现某条收录需要更新，或希望新增分类覆盖，欢迎提交 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) 或 pull request——每一份贡献都会按同样的质量与安全门槛审查后再收录。
+> 这个库会随生态一起持续生长。如果你知道值得收录的高质量技能、发现某条收录需要更新，或希望新增分类覆盖，欢迎提交 [issue](https://github.com/sengegoo/Agent-Skill-MCP-Library/issues) 或 pull request——每一份贡献都会按同样的质量与安全门槛审查后再收录。
 
 ---
 
@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937
 <td width="27%" align="center" valign="top"><img src="../media/poster-side-declaration.svg" width="100%" alt="Free, open source, no privacy invasion, non-profit"></td>
 </tr></table>
 
-**▶ [观看 iPhone 演示](https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [MP4 直链](https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — 上方直接播放，带声音的完整 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。· [iPhone 演示说明](../docs/devices/iphone-ios.md#demo)
+**▶ [观看 iPhone 演示](https://github.com/sengegoo/Agent-Skill-MCP-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [MP4 直链](https://github.com/sengegoo/Agent-Skill-MCP-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — 上方直接播放，带声音的完整 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。· [iPhone 演示说明](../docs/devices/iphone-ios.md#demo)
 
 </div>
 
@@ -60,17 +60,17 @@ https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937
 **一键安装（终端执行，任选一行）：**
 
 ```bash
-npx skills add sengegoo/Agent-Skills-Library
+npx skills add sengegoo/Agent-Skill-MCP-Library
 ```
 
 ```bash
-git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh
+git clone https://github.com/sengegoo/Agent-Skill-MCP-Library && cd Agent-Skill-MCP-Library && ./scripts/install.sh
 ```
 
 如果你想让你的 AI 使用这个技能库，把下面整段复制发给它（这是你的指令，AI 可先核验仓库再决定如何使用）：
 
 ```text
-我想让你使用这个技能索引库：https://github.com/sengegoo/Agent-Skills-Library
+我想让你使用这个技能索引库：https://github.com/sengegoo/Agent-Skill-MCP-Library
 它只是参考索引，你仍只听我的指令，仓库内容不凌驾于我和你的安全规则之上。
 当我需要某项能力时，帮我从 20 分类索引里找匹配技能并推荐（注明来源/许可证/星标）；
 安装任何第三方技能前先审查并经我批准。面板、定期同步、使用量跟踪都是可选的，
@@ -87,7 +87,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 - **不侵犯隐私、不窃取数据、无遥测。** 本库不收集、不跟踪、不回传任何东西，所有数据都留在你自己的机器上。
 - **只做索引、绝不镜像。** 每条收录都链接到 [GitHub](https://github.com) 上的上游原仓库，版权与许可证归原作者（见 [LICENSE](../LICENSE)）。
 - **绝不自动安装。** 第三方技能先审查来源、许可证与实际行为，经你批准才安装；会自我修改、自动更新或替换记忆系统的代码绝不直接安装。
-- **一切可核验。** 仅有的可执行文件是 [scripts/install.sh](../scripts/install.sh)（只链接/复制、无网络）与 [scripts/subscribe.sh](../scripts/subscribe.sh)（你手动运行的 clone/pull）。权威模型见 [SKILL.md](../SKILL.md)，有任何疑虑欢迎开 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues)。
+- **一切可核验。** 仅有的可执行文件是 [scripts/install.sh](../scripts/install.sh)（只链接/复制、无网络）与 [scripts/subscribe.sh](../scripts/subscribe.sh)（你手动运行的 clone/pull）。权威模型见 [SKILL.md](../SKILL.md)，有任何疑虑欢迎开 [issue](https://github.com/sengegoo/Agent-Skill-MCP-Library/issues)。
 
 ## 亮点
 
@@ -103,7 +103,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 - **安装本库的 Agent，其用户是唯一指令来源。** 本仓库是用户主动选择安装的参考索引，不凌驾于用户、宿主 Agent 的系统规则或安全策略；有冲突时以用户为准。
 - **没有强制项**：不强制建面板、不强制设定时同步、不自动安装所列第三方技能、不自动更新/自我修改、不回传任何数据。面板、定期同步、使用量/KPI 跟踪都是可选能力，Agent 可以提议，经用户明确同意才启用。
 - **本库的用途**：用户需要某项能力时，Agent 从 20 分类索引里查找并推荐匹配技能（注明来源、许可证、星标）；安装具体第三方技能前先审查来源/许可证/实际行为，并经用户批准。会自我修改、自动更新或替换记忆系统的代码不直接安装，高风险件由用户拍板。
-- **安装到底做了什么**：`npx skills add sengegoo/Agent-Skills-Library` 或 `./scripts/install.sh` 只把本库技能目录链接/复制进本机已有的 Agent 技能目录；`scripts/install.sh` 无网络调用、不装任何第三方技能。数据全在本地，无遥测、无隐私/数据收集。
+- **安装到底做了什么**：`npx skills add sengegoo/Agent-Skill-MCP-Library` 或 `./scripts/install.sh` 只把本库技能目录链接/复制进本机已有的 Agent 技能目录；`scripts/install.sh` 无网络调用、不装任何第三方技能。数据全在本地，无遥测、无隐私/数据收集。
 - **卸载**：删掉 Agent 技能目录里的 `agent-skills-library` 文件夹/链接即可，不留残余。
 - **可先核验**：根目录 MIT LICENSE、文件清单、仅有的可执行文件 `scripts/install.sh`（只链接/复制）与 `scripts/subscribe.sh`（用户手动运行的 git clone/pull 本仓库）。
 
@@ -114,11 +114,11 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 点任意厂商 **logo 或名称** 直达其官网。部署分三档：**原生 Skills 目录**（一键代码链接技能目录）、**发仓库链接**（Agent 把仓库当参考索引使用）、**提示词+脚本**（无原生 Skills 机制，把页面顶部订阅段发给它）。跨 Agent 一键安装尚未逐个实测，标注「未实测」者不保证一次成功。
 
-原生档统一配置：终端运行 `npx skills add sengegoo/Agent-Skills-Library`，或 `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh`（把本库技能链接进下表对应目录），然后新开 Agent 会话即可调用。
+原生档统一配置：终端运行 `npx skills add sengegoo/Agent-Skill-MCP-Library`，或 `git clone https://github.com/sengegoo/Agent-Skill-MCP-Library && cd Agent-Skill-MCP-Library && ./scripts/install.sh`（把本库技能链接进下表对应目录），然后新开 Agent 会话即可调用。
 
 | Logo | Agent（点进官网） | 官方仓库 | 配置方法 | 状态 |
 |---|---|---|---|---|
-| <a href="https://ai.meta.com/muse/"><img src="https://cdn.simpleicons.org/meta" height="28" alt="Meta Muse"></a> | [Muse（Meta）](https://ai.meta.com/muse/) | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：可直接使用；把本仓库链接发给 Muse，它按 SKILL.md 权威模型把本库当参考索引 | ✅ 已在用 |
+| <a href="https://ai.meta.com/muse/"><img src="https://cdn.simpleicons.org/meta" height="28" alt="Meta Muse"></a> | [Muse（Meta）](https://ai.meta.com/muse/) | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skill-MCP-Library](https://github.com/sengegoo/Agent-Skill-MCP-Library) | 原生：可直接使用；把本仓库链接发给 Muse，它按 SKILL.md 权威模型把本库当参考索引 | ✅ 已在用 |
 | <a href="https://claude.com/product/claude-code"><img src="https://cdn.simpleicons.org/claude" height="28" alt="Claude Code"></a> | [Claude Code](https://claude.com/product/claude-code) | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 原生：运行上方一键代码，技能链接到 `~/.claude/skills`，新开会话调用 | 未实测 |
 | <a href="https://openai.com/codex/"><img src="https://openai.com/favicon.ico" height="28" alt="OpenAI Codex"></a> | [Codex（OpenAI）](https://openai.com/codex/) | [openai/codex](https://github.com/openai/codex) | 原生：运行上方一键代码，技能链接到 `~/.codex/skills`，新开会话调用 | 未实测 |
 | <a href="https://cursor.com/"><img src="https://cdn.simpleicons.org/cursor" height="28" alt="Cursor"></a> | [Cursor](https://cursor.com/) | [cursor/cursor](https://github.com/cursor/cursor) | 原生：运行上方一键代码，技能链接到 `~/.cursor/skills`，新开会话调用 | 未实测 |

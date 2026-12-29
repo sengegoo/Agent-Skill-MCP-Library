@@ -13,8 +13,8 @@
 # Every update writes .subscription-merge-report.json and a timestamped
 # backup under .subscription-backup/ before touching the tree.
 set -euo pipefail
-REPO="${ASL_SUBSCRIBE_REPO:-https://github.com/sengegoo/Agent-Skills-Library.git}"
-DIR="${1:-$HOME/Agent-Skills-Library}"
+REPO="${ASL_SUBSCRIBE_REPO:-https://github.com/sengegoo/Agent-Skill-MCP-Library.git}"
+DIR="${1:-$HOME/Agent-Skill-MCP-Library}"
 if [ ! -d "$DIR/.git" ]; then
   git clone "$REPO" "$DIR"
   echo "Skills library installed at $DIR"
@@ -25,7 +25,7 @@ fi
 # repointed elsewhere (supply-chain guard).
 ORIGIN="$(git -C "$DIR" remote get-url origin 2>/dev/null || true)"
 case "$ORIGIN" in
-  "$REPO"|"https://github.com/sengegoo/Agent-Skills-Library"|"git@github.com:sengegoo/Agent-Skills-Library.git"|"https://github.com/sengegoo/Agent-Skill-MCP-Library.git"|"https://github.com/sengegoo/Agent-Skill-MCP-Library"|"git@github.com:sengegoo/Agent-Skill-MCP-Library.git")
+  "$REPO"|"https://github.com/sengegoo/Agent-Skill-MCP-Library"|"git@github.com:sengegoo/Agent-Skill-MCP-Library.git"|"https://github.com/sengegoo/Agent-Skills-Library.git"|"https://github.com/sengegoo/Agent-Skills-Library"|"git@github.com:sengegoo/Agent-Skills-Library.git")
     ;;
   *)
     echo "refusing to pull: $DIR origin is '$ORIGIN', expected $REPO" >&2

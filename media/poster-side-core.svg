@@ -68,7 +68,7 @@ text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;fill:#
 <rect x="36" y="1596" width="528" height="176" rx="18" class="card"/>
 <circle cx="72" cy="1636" r="6" fill="#ff2e5f" class="blink"/><text x="92" y="1645" class="h">One-Line Install</text>
 <text x="64" y="1680" class="b">npx skills add sengegoo/</text>
-<text x="64" y="1712" class="b">Agent-Skills-Library</text>
+<text x="64" y="1712" class="b">Agent-Skill-MCP-Library</text>
 <text x="64" y="1744" class="sm">Portable Skills for every Agent</text>
 <path d="M84 1800 H516" stroke="#22d3ee" stroke-width="2.5" class="edge"/>
 <circle r="6" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M84 1800 H516"/></circle>

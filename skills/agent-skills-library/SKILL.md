@@ -53,7 +53,7 @@ only links upstream.
 
 ## Install / uninstall, exactly what happens
 
-- `npx skills add sengegoo/Agent-Skills-Library` (the open Agent
+- `npx skills add sengegoo/Agent-Skill-MCP-Library` (the open Agent
   Skills installer) or `./scripts/install.sh` only links/copies this skill
   folder into agent skill directories that already exist on the
   user's machine. `scripts/install.sh` makes no network calls and installs
