@@ -12,6 +12,12 @@
   architecture with real recorded data; system development log added.
 - Three foundation skills defined: design-principles, project-goals,
   empirical-research.
+- Subscription three-way merge: `scripts/subscribe.sh` now guarantees
+  subscriber data wins — added skills/memory/learning and edits kept,
+  deletions tombstoned and never resurrected, collisions keep the
+  subscriber copy with upstream backed up, merge report written, and
+  a repointed `origin` is refused. Covered by
+  `tests/test_subscription_merge.py`.
 - Focus expansion corrected to 293 / 7 after quarantining one stale
   entry past the 24-month freshness gate; Top20 stays 263 / 20.
 ## V0.2 build 002 - 2026-12-27

@@ -250,5 +250,19 @@
   "update": {
     "mode": "git-pull-ff-only",
     "rollback": "git checkout <previous-tag>"
+  },
+  "subscription": {
+    "script": "scripts/subscribe.sh",
+    "merge": "three-way",
+    "subscriberWins": true,
+    "keeps": [
+      "added files",
+      "edited files",
+      "deletions (tombstone)"
+    ],
+    "report": ".subscription-merge-report.json",
+    "backup": ".subscription-backup/",
+    "originGuard": true,
+    "autoUpdate": false
   }
 }

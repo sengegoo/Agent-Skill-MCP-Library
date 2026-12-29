@@ -85,7 +85,8 @@ enable them only with my consent. See the repository README for how to install; 
 - **No privacy invasion, no data theft, no telemetry.** This library collects nothing, tracks nothing, and sends nothing back. All data stays on your own machine.
 - **Index only, never a mirror.** Every entry links upstream to its [original repository on GitHub](https://github.com); copyright and licenses stay with the original authors (see [LICENSE](LICENSE)).
 - **Nothing auto-installs.** A third-party skill is reviewed — source, license, actual behavior — and installed only with your approval. Self-modifying, auto-updating, or memory-replacing code is never installed directly.
-- **You can verify everything.** The only executable files are [scripts/install.sh](scripts/install.sh) (link/copy only, no network) and [scripts/subscribe.sh](scripts/subscribe.sh) (a clone/pull you run yourself). Read [SKILL.md](SKILL.md) for the authority model, or open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) with any concern.
+- **Subscription updates never overwrite you.** `bash scripts/subscribe.sh [dir]` is a three-way merge you run yourself: upstream new/updated files arrive, your added skills/memory/learning files and your edits are kept (upstream copies backed up under `.subscription-backup/`), files you deleted stay deleted (tombstone, never resurrected), and every update writes `.subscription-merge-report.json`. It refuses to pull if the directory's `origin` was repointed elsewhere.
+- **You can verify everything.** The only executable files are [scripts/install.sh](scripts/install.sh) (link/copy only, no network) and [scripts/subscribe.sh](scripts/subscribe.sh) (the three-way-merge updater above). Read [SKILL.md](SKILL.md) for the authority model, or open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) with any concern.
 
 ## Highlights
 

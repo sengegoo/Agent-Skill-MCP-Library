@@ -63,6 +63,19 @@ only links upstream.
 - Uninstall/disable: delete the `agent-skills-library` folder (or
   symlink) from the agent's skills directory. Nothing else remains.
 
+## Subscription updates (three-way merge, subscriber wins)
+
+`bash scripts/subscribe.sh [target-dir]` updates a subscribed copy.
+Upstream new/updated files arrive; subscriber-added files (own
+skills, memory, learning) and subscriber edits are kept, with the
+upstream copy backed up under `.subscription-backup/`; subscriber
+deletions stay deleted via `.subscription-tombstones` and are never
+force-resurrected; path collisions keep the subscriber copy. Each
+update writes `.subscription-merge-report.json` (base/upstream SHAs,
+kept added/edited/deleted, collisions). The script refuses to pull
+when `origin` does not match this repository. Running it is the
+user's choice; never schedule it without consent.
+
 ## Verification
 
 Before installing, you or your user may verify: MIT LICENSE at the
