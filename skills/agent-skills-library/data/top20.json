@@ -14464,41 +14464,6 @@
           "securityReview": "strict-pass; source public; manual review before install"
         },
         {
-          "fullName": "Uminosachi/sd-webui-inpaint-anything",
-          "url": "https://github.com/Uminosachi/sd-webui-inpaint-anything",
-          "description": "Inpaint Anything extension performs stable diffusion inpainting on a browser UI using masks from Segment Anything.",
-          "stars": 1294,
-          "forks": 115,
-          "license": "Apache-2.0",
-          "language": "Python",
-          "topics": [
-            "ai-art",
-            "anything",
-            "diffusers",
-            "diffusion",
-            "extension",
-            "generative-art",
-            "gradio",
-            "huggingface",
-            "huggingface-diffusers",
-            "image-generation",
-            "image2image",
-            "img2img",
-            "inpaint",
-            "inpaint-anything",
-            "inpainting",
-            "latent-diffusion",
-            "segment",
-            "segment-anything",
-            "segmentation",
-            "stable-diffusion"
-          ],
-          "pushedAt": "2024-12-28T02:28:26Z",
-          "primaryCategory": "art-director",
-          "secondaryCategories": [],
-          "securityReview": "strict-pass; source public; manual review before install"
-        },
-        {
           "fullName": "fand/vfx-js",
           "url": "https://github.com/fand/vfx-js",
           "description": "WebGL effects made easy.",
@@ -14743,8 +14708,8 @@
       "voice-audio": 50,
       "text-editing": 38,
       "image-visual": 50,
-      "art-director": 35
+      "art-director": 34
     },
-    "total": 294
+    "total": 293
   }
 }
