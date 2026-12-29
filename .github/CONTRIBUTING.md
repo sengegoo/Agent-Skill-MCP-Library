@@ -1,6 +1,6 @@
 # Contributing
 
-Open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) or send a pull request; either one helps Agent Skills Library get better. Suggest a skill you have actually used, report an entry that is outdated or wrong, or pick something focused. For anything larger than a correction, open an issue first so we can agree on the shape before work starts.
+Open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) or send a pull request; either one helps Agent Skill & MCP Library get better. Suggest a skill you have actually used, report an entry that is outdated or wrong, or pick something focused. For anything larger than a correction, open an issue first so we can agree on the shape before work starts.
 
 [AGENTS.md](../AGENTS.md) is the short version for coding agents and for people in a hurry: the authority model in one screen. The two must agree; when they do not, fix both.
 

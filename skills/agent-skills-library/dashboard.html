@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Agent Skills Library · Skills Hub</title>
+<title>Agent Skill &amp; MCP Library · Skill &amp; MCP Hub</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b16;color:#e8eefc}
 header{position:sticky;top:0;z-index:5;background:rgba(7,11,22,.94);backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid #223}
@@ -23,7 +23,7 @@ section{flex:1;min-width:0;padding:10px}
 .note{font-size:11px;color:#8fa3c8;line-height:1.5}footer{padding:14px;font-size:11px;color:#8fa3c8}
 @media(min-width:760px){nav{width:190px;flex-basis:190px}nav button{text-align:left;padding:8px}nav b{display:inline}}
 </style></head><body>
-<header><h1>🧭 Skills Hub <span id="ver"></span></h1>
+<header><h1>🧭 Skill &amp; MCP Hub <span id="ver"></span></h1>
 <div class="sub" id="tagline"></div>
 <div class="metrics" id="metrics"></div>
 <div class="controls"><input id="q" type="search"><select id="lang" aria-label="Language"></select></div></header>
@@ -100,7 +100,7 @@ function render(){
   <span class="badge">${e.layer||""}</span><div class="desc">${esc(e.description)}</div>
   <div class="meta">★${Number(e.stars||0).toLocaleString()} · ⑂${Number(e.forks||0).toLocaleString()}<span class="badge">${esc(e.license)}</span><span class="badge">${esc(e.language||"")}</span></div></article>`).join("")
   ||`<div class="card">${L[3]}: 0</div>`;
- $("foot").textContent=L[9]+" Agent Skills Library V0.3 · build 001 · ★≥1,000 · MIT/Apache-2.0";
+ $("foot").textContent=L[9]+" Agent Skill &amp; MCP Library V0.3 · build 001 · ★≥1,000 · MIT/Apache-2.0";
 }
 $("lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join("");
 $("lang").value=lang;$("lang").onchange=e=>{lang=e.target.value;localStorage.setItem("asl-lang",lang);render();};

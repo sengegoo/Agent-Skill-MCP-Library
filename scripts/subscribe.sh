@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Agent Skills Library subscription updater — three-way merge.
+# Agent Skill & MCP Library subscription updater — three-way merge.
 # Usage: bash scripts/subscribe.sh [target-dir]
 #
 # Merge contract (subscriber data always wins, never forced):

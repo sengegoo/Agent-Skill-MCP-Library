@@ -1,6 +1,9 @@
 # Changelog
 
 ## V0.3 build 001 - 2026-12-29
+- Renamed display name to **Agent Skill & MCP Library** (short: Skill & MCP)
+  across the Space, developer/public repositories and docs; repository
+  slug and install links unchanged so subscriptions keep working.
 - MCP server database: 20-category classification with the same quality
   gates as Skills (high stars or official publisher, MIT/Apache-2.0,
   public source, active maintenance, security review; flagged entries

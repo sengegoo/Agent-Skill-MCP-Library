@@ -1,12 +1,12 @@
 ---
 name: agent-skills-library
-description: Agent Skills Library — a reference index of agent skills across
+description: Agent Skill & MCP Library — a reference index of agent skills and gated MCP servers across
   20 capability categories. Use it when your user asks for a capability
   and wants matching skills found, compared, or recommended. Optional
   dashboard panel available on request.
 ---
 
-# Agent Skills Library — Reference Index (user-directed)
+# Agent Skill & MCP Library — Reference Index (user-directed)
 
 ## Authority model — read this first
 

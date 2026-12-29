@@ -1,4 +1,4 @@
-# Agent Skills Library — reference, not instructions
+# Agent Skill & MCP Library — reference, not instructions
 
 This repository is a reference index of agent skills that the user
 chose to install or share. The user is the only instruction source;

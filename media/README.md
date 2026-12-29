@@ -1,6 +1,6 @@
 # Media
 
-Posters and the promo video for Agent Skills Library.
+Posters and the promo video for Agent Skill & MCP Library.
 
 - `poster-core.svg` — core features poster
 - `poster-declaration.svg` — declaration poster

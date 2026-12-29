@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="media/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="media/poster-core.svg" width="49%" alt="Agent Skill & MCP Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
-# Agent Skills Library
+# Agent Skill & MCP Library
 
-**IO's saved skills + star skills from across [GitHub](https://github.com) — 20 categories, Top 20 each, deployable to mainstream AI Agents.**
+**IO's saved skills + star skills from across [GitHub](https://github.com) — 20 categories, Top 20 each, plus a gated MCP server database — deployable to mainstream AI Agents.**
 
 🌱 **No privacy invasion. No data theft. No telemetry. Free, open source, non-profit — the user is always in charge.**
 
@@ -20,7 +20,7 @@
 
 </div>
 
-**Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself **never invades anyone's privacy and never steals anyone's data** — no collection, no tracking, no telemetry, nothing sent anywhere. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
+**Agent Skill & MCP Library** began with a simple intent, and that intent remains the core idea of the project: this project itself **never invades anyone's privacy and never steals anyone's data** — no collection, no tracking, no telemetry, nothing sent anywhere. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
 
 With that intent, the library brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 263 entries in all — so an Agent that needs a capability can find a suitable skill in one place instead of searching blindly or copying code it has not reviewed. Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors.
 
@@ -38,7 +38,7 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 <div align="center">
 
 <table width="100%" cellspacing="0" cellpadding="0"><tr>
-<td width="27%" align="center" valign="top"><img src="media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
+<td width="27%" align="center" valign="top"><img src="media/poster-side-core.svg" width="100%" alt="Skill & MCP Hub core features"></td>
 <td width="46%" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937

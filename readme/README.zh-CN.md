@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="../media/poster-core.svg" width="49%" alt="Agent Skills Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="../media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="../media/poster-core.svg" width="49%" alt="Agent Skill & MCP Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="../media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
-# Agent Skills Library
+# Agent Skill & MCP Library
 
 **IO 收藏 + 全 [GitHub](https://github.com) 明星技能参考索引 — 20 大分类、每类 Top20，部署到主流 AI Agent。**
 
@@ -22,7 +22,7 @@
 
 IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
 
-**Agent Skills Library** 是一个为 AI Agent 精选的 Skills 索引库。它把 IO 自己收藏的核心技能，与从全 GitHub 精选的明星技能汇集在一起——20 大能力分类、每类 Top20，共 263 条——让需要某项能力的 Agent 能在一个地方找到合适的技能，而不是盲目搜索、或照搬未经审查的代码。
+**Agent Skill & MCP Library** 是一个为 AI Agent 精选的 Skills 索引库。它把 IO 自己收藏的核心技能，与从全 GitHub 精选的明星技能汇集在一起——20 大能力分类、每类 Top20，共 263 条——让需要某项能力的 Agent 能在一个地方找到合适的技能，而不是盲目搜索、或照搬未经审查的代码。
 
 每条收录都只是索引：名称、简短说明、星标数、许可证，以及指向上游原仓库的链接。本库不镜像任何第三方代码，版权与许可证始终归原作者。收录前要过质量门槛（星标/forks 阈值、近期仍在维护、MIT/Apache-2.0、免费开源、安全审查），索引定期更新，且更新不降级、不丢用户已配置的技能。
 
@@ -40,7 +40,7 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 <div align="center">
 
 <table width="100%" cellspacing="0" cellpadding="0"><tr>
-<td width="27%" align="center" valign="top"><img src="../media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
+<td width="27%" align="center" valign="top"><img src="../media/poster-side-core.svg" width="100%" alt="Skill & MCP Hub core features"></td>
 <td width="46%" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937
