@@ -25,7 +25,7 @@ fi
 # repointed elsewhere (supply-chain guard).
 ORIGIN="$(git -C "$DIR" remote get-url origin 2>/dev/null || true)"
 case "$ORIGIN" in
-  "$REPO"|"https://github.com/sengegoo/Agent-Skills-Library"|"git@github.com:sengegoo/Agent-Skills-Library.git")
+  "$REPO"|"https://github.com/sengegoo/Agent-Skills-Library"|"git@github.com:sengegoo/Agent-Skills-Library.git"|"https://github.com/sengegoo/Agent-Skill-MCP-Library.git"|"https://github.com/sengegoo/Agent-Skill-MCP-Library"|"git@github.com:sengegoo/Agent-Skill-MCP-Library.git")
     ;;
   *)
     echo "refusing to pull: $DIR origin is '$ORIGIN', expected $REPO" >&2
