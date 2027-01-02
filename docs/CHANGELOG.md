@@ -1,5 +1,12 @@
 # Changelog
 
+## V0.3 build 007 - 2027-01-01
+
+- True 1:1 port: dashboard is the original panel client bundle
+  (9 panels, 10 languages, full i18n) with a local same-interface
+  implementation of all 29 actions over the public Top20/focus/MCP
+  data; subscriber state stays local, core private data stripped.
+
 ## V0.3 build 006 - 2027-01-01
 
 - Fix Index status filter: core/own/dust/cleanup/watch/removed chips now filter with live counts (sandbox-safe handlers, watch/remove toggles, own Σ14); usage log entries can be deleted individually.
