@@ -29,7 +29,7 @@ An index (not a mirror) of agent skills: the owner's starred skills
 plus star skills selected from across GitHub, organized into
 20 capability categories with quality gates (stars/forks, recent
 maintenance, license and security review). Data: `data/top20.json`
-(263 Top20 entries / 20 categories + 293 focus entries / 7 categories; counts are category entries, 218 unique repositories) and the MCP database index (`data/mcp.json`, 439 gated MCP servers / 20 categories, flagged entries banned). Copyright and licenses of listed
+(263 Top20 entries / 20 categories + 293 focus entries / 7 categories; counts are category entries, 218 unique repositories) and the MCP database index (`data/mcp.json`, 2469 MCP servers / 20 categories (active 451 stars>=1000 + observation 2018 stars 100..999, same license/activity gates, flagged entries banned and unlisted)). Copyright and licenses of listed
 third-party skills stay with their original authors; this repository
 only links upstream.
 
