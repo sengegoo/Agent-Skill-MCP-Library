@@ -1,5 +1,25 @@
 # Changelog
 
+## V0.3 build 003 - 2027-01-01
+- Packaging rebuilt to match the original panel 1:1 (public-safe):
+  left category rail (icon + count, overview only), intent banner,
+  first-screen metrics, Top20 bar, Skills Used crown Top3 with
+  KPI/IQ, 7W activity chart, five-stage pipeline, KPI Top5 /
+  projects / trend / IQ 70-160 / gathering-dust, QA five-line fused
+  canvas with 5 layers, routing and 12 nodes, self-check, MCP
+  20-category divert with transport/source/status and
+  active/observation/quarantine tiers, settings with language,
+  logs, authority, install and local backup export/import,
+  10 languages, phone-first compact icon-led dark premium UI.
+- MCP database now ships active + observation tiers collected fresh
+  from GitHub under the same gates: 2469 servers / 20 categories
+  (active 451, observation 2018); flagged entries banned and
+  unlisted. Counts are real collected rows, never padded.
+- Own skills complete: all 14 own skills ship installable
+  (public-safe copies), plus the agent-skills-library entry.
+- Local actions: search, recommend, dispatch, usage recording,
+  backup export/import and self-check run on-device only.
+
 ## V0.3 build 002 - 2027-01-01
 - 1:1 installable public edition: MCP database index now ships in
   `data/mcp.json` (20 categories, same gates, flagged entries banned

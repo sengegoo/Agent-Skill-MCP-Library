@@ -1,6 +1,6 @@
 {
   "version": "V0.3",
-  "build": "002",
+  "build": "003",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -8,8 +8,8 @@
     "generatedAt": "2026-12-24T10:50:05.128874+00:00"
   },
   "mcp": {
-    "total": 439,
-    "generatedAt": "2027-01-02T00:34:53.802559+00:00"
+    "total": 2469,
+    "generatedAt": "2027-01-02T00:50:09.103362+00:00"
   },
   "focusExpansion": {
     "total": 293,
@@ -70,11 +70,11 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "dedd97d7210e84b5efa6fa897d33cefa25b2f407f140c093a8d88c0e9cbb7b02"
+      "sha256": "83e2a53985813d66cf486738885cc945e25fe5f663109d4e3192d9c2fa9c7f04"
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "3ffc59d20e8f1d27617cd728669723f56fc00228fd97c3b3b02a57a720fb79fe"
+      "sha256": "d1a6d9425da1c3b54b7f79a86cc2409cf8aa348326a86ec462ab65dedb5ae954"
     },
     {
       "path": "assets/preview.svg",
@@ -82,11 +82,11 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "24ae660de9fdb33028fa2bf3e27993e7bbac72864629de6a55259ba7ba187d01"
+      "sha256": "9c9281d03c6cf79d59b9ca564d1428660fe702023e67c3e1f1ddda8303bd7c9e"
     },
     {
       "path": "data/mcp.json",
-      "sha256": "ded007c5567f75f2f6c4f5c54053de0ee617e121b3550bd8ac91eb683f8c2902"
+      "sha256": "3c8adf1a722bc3a864e2fa4e239032a6981deb248693d8eab1de47d8a261f048"
     },
     {
       "path": "data/top20.json",
@@ -98,11 +98,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "77ec99b127a2a23fc879da584ab8ae32b80e300a8299ef1f2fa85f7051fe9ea4"
+      "sha256": "cb2d5a12281dc53b957000cf24647d26ec16e4c1a76d40e90198f61287cbfe76"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "0515a6947fca2063bfffb9b6157c0f63f511645e1db60238aab97d0bc509ea12"
+      "sha256": "71b49209f2fcb17e7c49a0d5e6dfe770234a3b5612e6392d42c6e6bdb6053492"
     },
     {
       "path": "docs/devices/android.md",
@@ -182,11 +182,11 @@
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "3ffc59d20e8f1d27617cd728669723f56fc00228fd97c3b3b02a57a720fb79fe"
+      "sha256": "d1a6d9425da1c3b54b7f79a86cc2409cf8aa348326a86ec462ab65dedb5ae954"
     },
     {
       "path": "skills/agent-skills-library/data/mcp.json",
-      "sha256": "ded007c5567f75f2f6c4f5c54053de0ee617e121b3550bd8ac91eb683f8c2902"
+      "sha256": "3c8adf1a722bc3a864e2fa4e239032a6981deb248693d8eab1de47d8a261f048"
     },
     {
       "path": "skills/agent-skills-library/data/top20.json",
@@ -197,12 +197,52 @@
       "sha256": "03bd23c42f3b705474e617595f234e9c7393353b9fcc2326acd6a239e9e52287"
     },
     {
+      "path": "skills/character_video_direction/SKILL.md",
+      "sha256": "912caa896c4be94c8b27ed6c1b3c1aaba379b92c78d66e525d2ef7911b23fdb6"
+    },
+    {
+      "path": "skills/complete_handoff_reports/SKILL.md",
+      "sha256": "51b3e91ac2539b9cedbba1b7e9fe21f3e56ad87b5be0777a3be541832515758e"
+    },
+    {
       "path": "skills/defect_audit_loop/SKILL.md",
       "sha256": "bb6bbde3d4fac250a10e7976699fffd1dda949af08295f5519f27cbcddd9aac4"
     },
     {
+      "path": "skills/info_access_official_routes/SKILL.md",
+      "sha256": "ce22fb0f52cffe2dd35a2abadf3146715bd7df0f12d93f60e1b5f23649648cef"
+    },
+    {
+      "path": "skills/link_intake/SKILL.md",
+      "sha256": "a2e92332c0bc8a6f7b281f953ca174beb6bae1574130df51caf6503d59f69f4a"
+    },
+    {
+      "path": "skills/media_prompt_library/SKILL.md",
+      "sha256": "400e002342021a38e75292de170b41533bb22583198e7bcbfcf551d4a7136865"
+    },
+    {
+      "path": "skills/skill_scout/SKILL.md",
+      "sha256": "bd2e8998ab5963ac365865772d235f8f6bf1a2521c3919221a2399c4e51babc3"
+    },
+    {
+      "path": "skills/skills_health_audit/SKILL.md",
+      "sha256": "a9ed65a3b9086271a9595271acfac9ec62a51a613996524f6fc7d71b7e67bbf9"
+    },
+    {
+      "path": "skills/ui_design_system_router/SKILL.md",
+      "sha256": "30d854702cd15f3131c2a112c1b9b7c8cf308e77f5dcd95d0124081274c58615"
+    },
+    {
       "path": "skills/verify_space_repairs/SKILL.md",
       "sha256": "c8015787c3cd2652994b099c347c5c92b67a25a61e42129668c0e1bd501ae9c5"
+    },
+    {
+      "path": "skills/video_frame_qa/SKILL.md",
+      "sha256": "b2ab39fafe96c70efe2b153c738245687c5613f325ad38ada671a4dc357b84f7"
+    },
+    {
+      "path": "skills/visual_structure_diagram/SKILL.md",
+      "sha256": "829d65786acb9ee086d79b919e00725f00dddd64a991416cafd12e63d66eeb2a"
     }
   ]
 }
