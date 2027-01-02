@@ -9,8 +9,8 @@ header{position:sticky;top:0;z-index:9;background:rgba(5,8,15,.94);backdrop-filt
 h1{font-size:16px;margin:0;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ver{color:#ff3b6b;font-weight:700;font-size:12px;white-space:nowrap}
 .brand select{margin-left:auto;background:#0b1220;color:#dbe6ff;border:1px solid #26365e;border-radius:9px;padding:6px;max-width:118px}
-.tabs{display:flex;gap:5px;margin-top:8px;background:#0a101f;border:1px solid #1d2a4d;border-radius:14px;padding:4px;overflow-x:auto}
-.tabs button{flex:1;white-space:nowrap;background:transparent;color:#c7d4f2;border:0;border-radius:11px;padding:8px 6px;font-size:12.5px;cursor:pointer}
+.tabs{display:flex;gap:3px;margin-top:8px;background:#0a101f;border:1px solid #1d2a4d;border-radius:14px;padding:4px;overflow:hidden}
+.tabs button{flex:1 1 0;min-width:0;min-height:42px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:transparent;color:#c7d4f2;border:0;border-radius:11px;padding:8px 2px;font-size:12px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .tabs button.on{background:linear-gradient(90deg,#3b0f22,#57122b);color:#ff5c85;box-shadow:inset 2px 0 0 #ff2e63;font-weight:700}
 .searchrow{display:flex;gap:6px;margin-top:7px}.searchrow input{flex:1;min-width:0;background:#0b1220;color:#eef2ff;border:1px solid #26365e;border-radius:11px;padding:9px 11px;font-size:13px}
 .btn{background:#0d1730;color:#dbe6ff;border:1px solid #2b4476;border-radius:11px;padding:8px 11px;font-size:12.5px;cursor:pointer;white-space:nowrap}
@@ -53,6 +53,7 @@ h2{font-size:16px;margin:6px 0 8px}h3{font-size:13.5px;margin:14px 0 7px;color:#
 textarea,input.txt,select.sel{width:100%;background:#0b1220;color:#eef2ff;border:1px solid #26365e;border-radius:11px;padding:9px;font-size:12.5px;margin:5px 0}
 footer{padding:16px 12px 30px;font-size:11px;color:#8fa3c8;text-align:center;line-height:1.7}
 svg text{font-family:inherit}
+@media(max-width:430px){.tabs button{font-size:10.5px;padding:8px 1px}h1{font-size:14px}.brand select{max-width:96px}}
 @media(min-width:820px){.rail{width:76px;flex-basis:76px}h1{font-size:19px}.metrics .metric b{font-size:23px}}
 </style></head><body>
 <header>
@@ -115,6 +116,17 @@ es:{n:"Español",intent:"Idea original: nunca robar privacidad ni datos · Skill
 ja:{n:"日本語",intent:"原点：プライバシーもデータも決して盗まない · AI / Agent が呼べる携帯 Skills · 管理と観察が簡単 · 使って学ぶ",search:"Skills / MCPを検索",tabs:["概要","MCPデータベース","KPI","QAゲート 🧬","設定"],all:"すべて",top:"Top20",focus:"重点",saved:"保存Skills",starred:"全スター",quar:"隔離",used:"Skills Used",dispatch:"Dispatch",recommend:"推薦",activity:"7Wアクティビティ",pipeline:"Pipeline",own:"自有Skills",foot:"索引とリンクのみ。導入前にソースとライセンスを確認してください。"},
 ko:{n:"한국어",intent:"초심: 개인정보와 데이터를 절대 훔치지 않음 · AI / Agent가 호출하는 휴대용 Skills · 쉬운 관리와 관찰 · 사용하며 학습",search:"Skills / MCP 검색",tabs:["개요","MCP 데이터베이스","KPI","QA 게이트 🧬","설정"],all:"전체",top:"Top20",focus:"집중",saved:"저장 Skills",starred:"전체 스타",quar:"격리",used:"Skills Used",dispatch:"Dispatch",recommend:"추천",activity:"7W 활동",pipeline:"Pipeline",own:"자체 Skills",foot:"인덱스와 링크만 제공합니다. 설치 전 소스와 라이선스를 확인하세요."},
 pt:{n:"Português",intent:"Ideia original: nunca roubar privacidade nem dados · Skills portáteis para IA / agentes · gestão e observação fáceis · aprender usando",search:"Buscar skills / MCP",tabs:["Visão geral","Base MCP","KPI","Porta QA 🧬","Definições"],all:"Tudo",top:"Top20",focus:"Foco",saved:"Skills salvas",starred:"Todas favoritas",quar:"Quarentena",used:"Skills Used",dispatch:"Dispatch",recommend:"Recomendar",activity:"Atividade 7W",pipeline:"Pipeline",own:"Skills próprias",foot:"Somente índice e links. Revise fonte e licença antes de instalar."}};
+const SET={
+en:{slogan:"Free, open source, no privacy invasion, non-profit. Let's build it together.",lang:"Language",auth:"Authority Model",authD:"The user is the sole instruction source. Panel, sync and KPI tracking are optional and consent-based. No auto-install, no auto-update, no telemetry, no data leaves this device.",install:"Install",one:"One-line subscribe",local:"Local install",manual:"Manual update",sub:"Subscription merge: subscriber data wins; own skills, memory and learning are never overwritten; deletions never resurrect. Uninstall: delete the skill links or directory.",backup:"Backup · Export / Import",exp:"Export",imp:"Import",impOk:"Import complete. Local data updated.",impBad:"Invalid JSON. Nothing was imported.",expOk:"Exported. Copy the JSON above.",localOnly:"Local only",logs:"Logs",clear:"Clear local log",inv:"Data Inventory",focus:"Focus expansion",own:"Own skills",quar:"Quarantined (cumulative)",empty:"Empty"},
+"zh-CN":{slogan:"免费、开源、无隐私侵犯、非营利。让我们一起构建它。",lang:"语言",auth:"权威模型",authD:"用户是唯一指令来源。面板、同步、KPI 追踪可选且需同意。无自动安装、无自动更新、无遥测、数据不出本机。",install:"安装",one:"一行订阅",local:"本地安装",manual:"手动更新",sub:"订阅合并：订阅者优先；自有技能、记忆、学习永不覆盖；删除永不复活。卸载：删除技能链接或目录。",backup:"备份 · 导出 / 导入",exp:"导出",imp:"导入",impOk:"导入完成，本地数据已更新。",impBad:"JSON 无效，未导入任何数据。",expOk:"导出完成，复制上方 JSON。",localOnly:"仅本地数据",logs:"日志",clear:"清空本地日志",inv:"数据清单",focus:"重点扩库",own:"自有技能",quar:"隔离累计",empty:"空"},
+"zh-TW":{slogan:"免費、開源、無隱私侵犯、非營利。讓我們一起構建它。",lang:"語言",auth:"權威模型",authD:"用戶是唯一指令來源。面板、同步、KPI 追蹤可選且需同意。無自動安裝、無自動更新、無遙測、數據不出本機。",install:"安裝",one:"一行訂閱",local:"本地安裝",manual:"手動更新",sub:"訂閱合併：訂閱者優先；自有技能、記憶、學習永不覆蓋；刪除永不復活。卸載：刪除技能連結或目錄。",backup:"備份 · 匯出 / 匯入",exp:"匯出",imp:"匯入",impOk:"匯入完成，本地數據已更新。",impBad:"JSON 無效，未匯入任何數據。",expOk:"匯出完成，複製上方 JSON。",localOnly:"僅本地數據",logs:"日誌",clear:"清空本地日誌",inv:"數據清單",focus:"重點擴庫",own:"自有技能",quar:"隔離累計",empty:"空"},
+fr:{slogan:"Gratuit, open source, sans atteinte à la vie privée, à but non lucratif. Construisons-le ensemble.",lang:"Langue",auth:"Modèle d'autorité",authD:"L'utilisateur est la seule source d'instructions. Panneau, synchronisation et KPI sont optionnels et consentis. Aucune installation automatique, aucune télémétrie, aucune donnée ne quitte cet appareil.",install:"Installation",one:"Abonnement en une ligne",local:"Installation locale",manual:"Mise à jour manuelle",sub:"Fusion d'abonnement : les données de l'abonné priment ; skills, mémoire et apprentissage ne sont jamais écrasés ; les suppressions ne reviennent jamais. Désinstaller : supprimer les liens ou le dossier.",backup:"Sauvegarde · Export / Import",exp:"Exporter",imp:"Importer",impOk:"Import terminé. Données locales mises à jour.",impBad:"JSON invalide. Rien n'a été importé.",expOk:"Exporté. Copiez le JSON ci-dessus.",localOnly:"Local uniquement",logs:"Journaux",clear:"Effacer le journal local",inv:"Inventaire des données",focus:"Extension Focus",own:"Skills propres",quar:"Quarantaine (cumul)",empty:"Vide"},
+ru:{slogan:"Бесплатно, открытый код, без вторжения в приватность, некоммерчески. Давайте строить вместе.",lang:"Язык",auth:"Модель полномочий",authD:"Пользователь — единственный источник инструкций. Панель, синхронизация и KPI опциональны и по согласию. Нет автоустановки, автообновления и телеметрии; данные не покидают устройство.",install:"Установка",one:"Подписка одной строкой",local:"Локальная установка",manual:"Ручное обновление",sub:"Слияние подписки: данные подписчика в приоритете; собственные skills, память и обучение никогда не перезаписываются; удалённое не возвращается. Удаление: убрать ссылки или папку.",backup:"Резервная копия · Экспорт / Импорт",exp:"Экспорт",imp:"Импорт",impOk:"Импорт завершён. Локальные данные обновлены.",impBad:"Недействительный JSON. Ничего не импортировано.",expOk:"Экспортировано. Скопируйте JSON выше.",localOnly:"Только локально",logs:"Журналы",clear:"Очистить локальный журнал",inv:"Инвентарь данных",focus:"Расширение Focus",own:"Собственные skills",quar:"Карантин (всего)",empty:"Пусто"},
+de:{slogan:"Kostenlos, Open Source, keine Privatsphäre-Verletzung, gemeinnützig. Bauen wir es gemeinsam.",lang:"Sprache",auth:"Autoritätsmodell",authD:"Der Nutzer ist die einzige Anweisungsquelle. Panel, Sync und KPI sind optional und einwilligungsbasiert. Keine Auto-Installation, kein Auto-Update, keine Telemetrie, keine Daten verlassen dieses Gerät.",install:"Installation",one:"Ein-Zeilen-Abo",local:"Lokale Installation",manual:"Manuelles Update",sub:"Abo-Merge: Abonnentendaten gewinnen; eigene Skills, Gedächtnis und Lernen werden nie überschrieben; Löschungen kehren nie zurück. Deinstallieren: Skill-Links oder Ordner löschen.",backup:"Backup · Export / Import",exp:"Exportieren",imp:"Importieren",impOk:"Import abgeschlossen. Lokale Daten aktualisiert.",impBad:"Ungültiges JSON. Nichts wurde importiert.",expOk:"Exportiert. JSON oben kopieren.",localOnly:"Nur lokal",logs:"Protokolle",clear:"Lokales Protokoll leeren",inv:"Dateninventar",focus:"Focus-Erweiterung",own:"Eigene Skills",quar:"Quarantäne (kumulativ)",empty:"Leer"},
+es:{slogan:"Gratis, código abierto, sin invadir la privacidad, sin fines de lucro. Construyámoslo juntos.",lang:"Idioma",auth:"Modelo de autoridad",authD:"El usuario es la única fuente de instrucciones. Panel, sincronización y KPI son opcionales y con consentimiento. Sin instalación automática, sin telemetría, ningún dato sale de este dispositivo.",install:"Instalación",one:"Suscripción en una línea",local:"Instalación local",manual:"Actualización manual",sub:"Fusión de suscripción: los datos del suscriptor prevalecen; skills, memoria y aprendizaje nunca se sobrescriben; lo borrado nunca vuelve. Desinstalar: borrar enlaces o carpeta.",backup:"Copia · Exportar / Importar",exp:"Exportar",imp:"Importar",impOk:"Importación completa. Datos locales actualizados.",impBad:"JSON no válido. No se importó nada.",expOk:"Exportado. Copia el JSON de arriba.",localOnly:"Solo local",logs:"Registros",clear:"Borrar registro local",inv:"Inventario de datos",focus:"Expansión Focus",own:"Skills propias",quar:"Cuarentena (acumulada)",empty:"Vacío"},
+ja:{slogan:"無料、オープンソース、プライバシー侵害なし、非営利。一緒に作りましょう。",lang:"言語",auth:"権限モデル",authD:"ユーザーが唯一の指示源です。パネル、同期、KPI追跡は任意で同意制。自動インストール、自動更新、テレメトリはなく、データはこの端末から出ません。",install:"インストール",one:"1行購読",local:"ローカルインストール",manual:"手動更新",sub:"購読マージ：購読者データが優先。自有Skills、記憶、学習は上書きされず、削除は復活しません。アンインストール：リンクまたはフォルダを削除。",backup:"バックアップ · エクスポート / インポート",exp:"エクスポート",imp:"インポート",impOk:"インポート完了。ローカルデータを更新しました。",impBad:"JSONが無効です。何もインポートされていません。",expOk:"エクスポート完了。上のJSONをコピーしてください。",localOnly:"ローカルのみ",logs:"ログ",clear:"ローカルログを消去",inv:"データ一覧",focus:"重点拡張",own:"自有Skills",quar:"隔離累計",empty:"空"},
+ko:{slogan:"무료, 오픈소스, 개인정보 침해 없음, 비영리. 함께 만들어요.",lang:"언어",auth:"권한 모델",authD:"사용자가 유일한 지시 출처입니다. 패널, 동기화, KPI 추적은 선택이며 동의 기반입니다. 자동 설치, 자동 업데이트, 텔레메트리가 없고 데이터는 이 기기를 떠나지 않습니다.",install:"설치",one:"한 줄 구독",local:"로컬 설치",manual:"수동 업데이트",sub:"구독 병합: 구독자 데이터 우선; 자체 Skills, 메모리, 학습은 덮어쓰지 않으며 삭제는 되살아나지 않습니다. 제거: 링크나 폴더 삭제.",backup:"백업 · 내보내기 / 가져오기",exp:"내보내기",imp:"가져오기",impOk:"가져오기 완료. 로컬 데이터가 업데이트되었습니다.",impBad:"JSON이 올바르지 않습니다. 가져온 데이터가 없습니다.",expOk:"내보내기 완료. 위 JSON을 복사하세요.",localOnly:"로컬 전용",logs:"로그",clear:"로컬 로그 지우기",inv:"데이터 목록",focus:"집중 확장",own:"자체 Skills",quar:"격리 누적",empty:"비어 있음"},
+pt:{slogan:"Grátis, código aberto, sem invadir a privacidade, sem fins lucrativos. Vamos construir juntos.",lang:"Idioma",auth:"Modelo de autoridade",authD:"O utilizador é a única fonte de instruções. Painel, sincronização e KPI são opcionais e com consentimento. Sem instalação automática, sem telemetria, nenhum dado sai deste dispositivo.",install:"Instalação",one:"Subscrição numa linha",local:"Instalação local",manual:"Atualização manual",sub:"Fusão de subscrição: os dados do subscritor prevalecem; skills, memória e aprendizagem nunca são substituídos; exclusões nunca voltam. Desinstalar: apagar links ou pasta.",backup:"Cópia · Exportar / Importar",exp:"Exportar",imp:"Importar",impOk:"Importação concluída. Dados locais atualizados.",impBad:"JSON inválido. Nada foi importado.",expOk:"Exportado. Copie o JSON acima.",localOnly:"Apenas local",logs:"Registos",clear:"Limpar registo local",inv:"Inventário de dados",focus:"Expansão Focus",own:"Skills próprias",quar:"Quarentena (acumulada)",empty:"Vazio"}};
 const FIVE=[["🧹","Purification","净化","#22c55e","Flagged entries are banned and quarantined; no override. 安全标记即封禁隔离，无例外。"],
 ["📚","Active Learning","学习","#38bdf8","Check memory and skills first; sediment only user-accepted methods. 先查记忆与技能，只沉淀用户接受的方法。"],
 ["🧠","Memory","记忆","#a78bfa","Usage and memory records keep real data only, never fabricated. 使用与记忆只记真实数据，绝不编造。"],
@@ -123,6 +135,7 @@ const FIVE=[["🧹","Purification","净化","#22c55e","Flagged entries are banne
 const LAYERS=[["📜","Rules 规则","Authority model, security gate, user is sole instruction source"],["🧰","Skills 技能","Own skills + indexed third-party skills, reviewed before install"],["🪝","Hooks 钩子","Self-check and QA triggers on the user path"],["🤖","Subagents 子代理","Focused workers, strict post isolation, report back"],["🔌","MCP","MCP database, same 20-category divert, least privilege"]];
 const NODES12=["Collect 收集","Gate 审查门","Classify 分类分流","Index 索引","Search 搜索","Recommend 推荐","Dispatch 调度","Apply 应用","Record 记录","Learn 学习","QA 质检","Evolve 进化"];
 const ACTIONS29=["search_skills","search_mcp","recommend","dispatch","record_usage","kpi_top5","kpi_trend","iq_score","dust_check","category_browse","mcp_tier_filter","mcp_transport_filter","own_skills","add_github_entry","export_backup","import_backup","self_check","qa_five_lines","pipeline_status","activity_7w","project_usage","language_switch","logs_view","authority_view","install_guide","subscribe_guide","quarantine_view","scope_lookup","version_info"];
+let backupMsg="",addOpen=false;
 let tab="overview",active="all",mcpCat="all",mcpTier="all",mcpTransport="all",showSkills=60,showMcp=60,lastDispatch=null,reco=null,selfCheck=null;
 let lang=localStorage.getItem("asl-lang")||"en";if(!LANGS[lang])lang="en";
 const $=id=>document.getElementById(id);
@@ -197,6 +210,7 @@ function renderOverview(L,tot,q){
  <span class="iq">★${Number(e.stars||0).toLocaleString()}<br>🧠${iq(e)}</span></div>`).join("")}
  <div class="row" style="margin-top:8px"><button class="btn" id="btnSearchCount">🔍 <b style="color:#ff5c85">${rows.length}</b> ›</button>
  <button class="btn" id="btnDispatch">🧭 ${L.dispatch}</button><button class="btn cyan" id="btnAdd">＋ GitHub</button></div>
+ ${addOpen?`<div class="row" style="margin-top:7px"><input class="txt" id="addName" style="flex:2;margin:0" placeholder="GitHub owner/repo" autocomplete="off"><button class="btn gold" id="btnAddGo">＋ Add 添加</button></div><div class="note" id="addMsg"></div>`:""}
  ${lastDispatch?`<div class="note" style="margin-top:7px">✅ Dispatched 已调度: <b>${esc(lastDispatch.fullName)}</b> · KPI ×${kpiOf(lastDispatch.fullName)} · recorded locally 本地记录</div>`:""}
  ${reco?`<h3>🧭 ${L.recommend} Top${reco.length}</h3>`+reco.map((e,i)=>entryCard(e,i)).join(""):""}
  </div>
@@ -215,9 +229,11 @@ function renderOverview(L,tot,q){
  $("goKpi").onclick=()=>{tab="kpi";render();window.scrollTo(0,0)};
  $("btnSearchCount").onclick=()=>$("q").focus();
  $("btnDispatch").onclick=()=>{const r=recommend(q,active);if(r[0])dispatch(r[0],"local")};
- $("btnAdd").onclick=()=>{const name=prompt("GitHub owner/repo");if(!name||!/^[\w.-]+\/[\w.-]+$/.test(name.trim()))return;
-  added.push({fullName:name.trim(),url:"https://github.com/"+name.trim(),description:"Added locally by the user 本地添加",stars:0,forks:0,license:"",language:"",primaryCategory:active==="all"?"skills-tools":active});
-  save("asl-added",added);render()};
+ $("btnAdd").onclick=()=>{addOpen=!addOpen;render();const i=$("addName");if(i)i.focus()};
+ const ag=$("btnAddGo");if(ag)ag.onclick=()=>{const name=($("addName").value||"").trim();
+  if(!/^[\w.-]+\/[\w.-]+$/.test(name)){$("addMsg").textContent="⚠️ owner/repo";return}
+  added.push({fullName:name,url:"https://github.com/"+name,description:"Added locally by the user 本地添加",stars:0,forks:0,license:"",language:"",primaryCategory:active==="all"?"skills-tools":active});
+  save("asl-added",added);addOpen=false;render()};
  const ms=$("moreSkills");if(ms)ms.onclick=()=>{showSkills+=120;render()};
  bindDispatch();
 }
@@ -324,41 +340,45 @@ function renderQa(L,tot){
   render()};
 }
 function renderSettings(L,tot){
+ const T=SET[lang]||SET.en;
  const mcpRows=(MCP&&MCP.servers)||[];
  $("setMain").innerHTML=`<h2>⚙️ ${L.tabs[4]}</h2>
  <div class="card"><b>Agent Skill &amp; MCP Library ${VERSION}</b><div class="desc">🌱 ${esc(L.intent)}</div>
- <div class="desc">Free, open source, no privacy invasion, non-profit. Let's build it together. 免费、开源、无隐私侵犯、非营利。让我们一起构建它。</div></div>
- <div class="card"><h3 style="margin-top:0">🌐 Language 语言 · 10</h3>
+ <div class="desc">${esc(T.slogan)}</div></div>
+ <div class="card"><h3 style="margin-top:0">🌐 ${esc(T.lang)} · 10</h3>
  <div class="chips">${Object.entries(LANGS).map(([k,v])=>`<button class="chip ${lang===k?"on":""}" data-lang="${k}">${v.n}</button>`).join("")}</div></div>
- <div class="card"><h3 style="margin-top:0">⚖️ Authority 权威模型</h3>
- <div class="desc">The user is the sole instruction source. Panel, sync and KPI tracking are optional and consent-based. No auto-install, no auto-update, no telemetry, no data leaves this device. 用户是唯一指令来源；面板、同步、KPI 追踪可选且需同意；无自动安装、无自动更新、无遥测、数据不出本机。</div></div>
- <div class="card"><h3 style="margin-top:0">📦 Install 安装</h3>
- <div class="kv"><span>One-line 一行订阅</span><code>npx skills add sengegoo/Agent-Skill-MCP-Library</code></div>
- <div class="kv"><span>Local 本地安装</span><code>./scripts/install.sh</code></div>
- <div class="kv"><span>Update 更新（手动）</span><code>bash scripts/subscribe.sh</code></div>
- <div class="note">Subscription merge: subscriber data wins, own skills/memory/learning never overwritten, deletions never resurrect. 订阅合并：订阅者优先，自有技能/记忆/学习永不覆盖，删除永不复活。Uninstall: delete the skill links/directory. 卸载：删除技能链接/目录。</div></div>
- <div class="card"><h3 style="margin-top:0">💾 Backup 备份 · Export / Import</h3>
- <div class="row"><button class="btn cyan" id="btnExport">⬇ Export 导出</button><button class="btn gold" id="btnImport">⬆ Import 导入</button></div>
- <textarea id="backupBox" rows="4" placeholder="Backup JSON 备份 JSON（usage / log / added / language）"></textarea>
- <div class="note" id="backupMsg">Local only 本地数据：usage ×${Object.keys(usage).length} · log ${log.length} · added ${added.length}</div></div>
- <div class="card"><h3 style="margin-top:0">📋 Logs 日志 · ${log.length}</h3>
- ${log.slice(-15).reverse().map(x=>`<div class="kv"><span>${esc(x.name)}</span><span class="note">${esc(String(x.t).slice(0,16).replace("T"," "))}</span></div>`).join("")||`<div class="note">Empty 空</div>`}
- <button class="btn" id="btnClearLog" style="width:100%">🗑️ Clear local log 清空本地日志</button></div>
- <div class="card"><h3 style="margin-top:0">🗄️ Data Inventory 数据清单</h3>
- <div class="kv"><span>🏆 Top20</span><b>${tot.t} / 20</b></div><div class="kv"><span>🎯 Focus 重点扩库</span><b>${tot.f} / 7</b></div>
+ <div class="card"><h3 style="margin-top:0">⚖️ ${esc(T.auth)}</h3>
+ <div class="desc">${esc(T.authD)}</div></div>
+ <div class="card"><h3 style="margin-top:0">📦 ${esc(T.install)}</h3>
+ <div class="kv"><span>${esc(T.one)}</span><code>npx skills add sengegoo/Agent-Skill-MCP-Library</code></div>
+ <div class="kv"><span>${esc(T.local)}</span><code>./scripts/install.sh</code></div>
+ <div class="kv"><span>${esc(T.manual)}</span><code>bash scripts/subscribe.sh</code></div>
+ <div class="note">${esc(T.sub)}</div></div>
+ <div class="card"><h3 style="margin-top:0">💾 ${esc(T.backup)}</h3>
+ <div class="row"><button class="btn cyan" id="btnExport">⬇ ${esc(T.exp)}</button><button class="btn gold" id="btnImport">⬆ ${esc(T.imp)}</button></div>
+ <textarea id="backupBox" rows="4" placeholder="Backup JSON (usage / log / added / language)"></textarea>
+ <div class="note" id="backupMsg" role="status" aria-live="polite" style="${backupMsg.startsWith("✅")?"color:#7bf0ae;font-weight:700":backupMsg.startsWith("❌")?"color:#ff8fab;font-weight:700":""}">${esc(backupMsg||(T.localOnly+"：usage ×"+Object.keys(usage).length+" · log "+log.length+" · added "+added.length))}</div></div>
+ <div class="card"><h3 style="margin-top:0">📋 ${esc(T.logs)} · ${log.length}</h3>
+ ${log.slice(-15).reverse().map(x=>`<div class="kv"><span>${esc(x.name)}</span><span class="note">${esc(String(x.t).slice(0,16).replace("T"," "))}</span></div>`).join("")||`<div class="note">${esc(T.empty)}</div>`}
+ <button class="btn" id="btnClearLog" style="width:100%">🗑️ ${esc(T.clear)}</button></div>
+ <div class="card"><h3 style="margin-top:0">🗄️ ${esc(T.inv)}</h3>
+ <div class="kv"><span>🏆 Top20</span><b>${tot.t} / 20</b></div><div class="kv"><span>🎯 ${esc(T.focus)}</span><b>${tot.f} / 7</b></div>
  <div class="kv"><span>★ Saved / starred</span><b>${ROUTES.route2} / ${ROUTES.route3}</b></div>
  <div class="kv"><span>🗄️ MCP</span><b>${mcpRows.length} / 20</b></div>
- <div class="kv"><span>✨ Own skills 自有技能</span><b>${OWN.length}</b></div>
- <div class="kv"><span>⛔ Quarantined 隔离累计</span><b>${ROUTES.quarantineCumulative}</b></div>
+ <div class="kv"><span>✨ ${esc(T.own)}</span><b>${OWN.length}</b></div>
+ <div class="kv"><span>⛔ ${esc(T.quar)}</span><b>${ROUTES.quarantineCumulative}</b></div>
  <div class="note">data/top20.json · data/mcp.json · generated ${esc(DATA.generatedAt||"")} / ${esc((MCP&&MCP.generatedAt)||"")}</div></div>`;
- document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem("asl-lang",lang);$("lang").value=lang;render()});
+ document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem("asl-lang",lang);$("lang").value=lang;backupMsg="";render()});
  $("btnExport").onclick=()=>{const data={usage,log,added,lang,exportedAt:new Date().toISOString()};
-  $("backupBox").value=JSON.stringify(data);$("backupMsg").textContent="✅ Exported 导出完成 · copy the JSON above 复制上方 JSON"};
+  $("backupBox").value=JSON.stringify(data);backupMsg="✅ "+T.expOk;
+  const m=$("backupMsg");m.textContent=backupMsg;m.style.color="#7bf0ae";m.style.fontWeight="700"};
  $("btnImport").onclick=()=>{try{const d=JSON.parse($("backupBox").value);
    if(d.usage)usage=d.usage;if(d.log)log=d.log;if(d.added)added=d.added;
-   save("asl-usage",usage);save("asl-log",log);save("asl-added",added);render()}
-  catch(e){$("backupMsg").textContent="❌ Invalid JSON 无效 JSON"}};
- $("btnClearLog").onclick=()=>{log=[];usage={};save("asl-log",log);save("asl-usage",usage);render()};
+   save("asl-usage",usage);save("asl-log",log);save("asl-added",added);
+   backupMsg="✅ "+T.impOk;render();
+   const m=$("backupMsg");if(m)m.scrollIntoView({block:"nearest"})}
+  catch(e){backupMsg="❌ "+T.impBad;const m=$("backupMsg");m.textContent=backupMsg;m.style.color="#ff8fab";m.style.fontWeight="700"}};
+ $("btnClearLog").onclick=()=>{log=[];usage={};save("asl-log",log);save("asl-usage",usage);backupMsg="";render()};
 }
 function render(){
  const L=LANGS[lang],tot=totals(),q=$("q").value.trim().toLowerCase();

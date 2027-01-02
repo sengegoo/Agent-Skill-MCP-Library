@@ -1,5 +1,15 @@
 # Changelog
 
+## V0.3 build 004 - 2027-01-01
+- Retained-item fixes, original packaging otherwise unchanged:
+  mobile tab bar fits Android Chrome widths (360/390/412) with no
+  horizontal scroll or truncated Settings tab and 42px touch
+  targets; Add-GitHub uses an inline form instead of a dialog
+  (sandboxed iframes block prompt dialogs); Settings headings,
+  labels and messages follow the selected language across all
+  10 languages; Import/Export show a visible success or failure
+  message that survives re-render.
+
 ## V0.3 build 003 - 2027-01-01
 - Packaging rebuilt to match the original panel 1:1 (public-safe):
   left category rail (icon + count, overview only), intent banner,
