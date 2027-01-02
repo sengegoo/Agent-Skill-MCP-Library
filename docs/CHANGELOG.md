@@ -1,5 +1,9 @@
 # Changelog
 
+## V0.3 build 009 - 2027-01-02
+
+- Fix dashboard footer i18n version (10 locales), own-skills registry now includes hard_lessons (15), MCP payload no longer truncates at 1500, setPinned accepts valid repositories outside the skills index.
+
 ## V0.3 build 008 - 2027-01-02
 
 - Audit fix: `hard_lessons` own skill now ships in `skills/` (it was
