@@ -1,5 +1,9 @@
 # Changelog
 
+## V0.3 build 006 - 2027-01-01
+
+- Fix Index status filter: core/own/dust/cleanup/watch/removed chips now filter with live counts (sandbox-safe handlers, watch/remove toggles, own Σ14); usage log entries can be deleted individually.
+
 ## V0.3 build 005 - 2027-01-01
 
 - Full-parity dashboard: index/categories/memory/evolution/AI hub/install pack/MCP decisions/QA 14 checks (local equivalents, core stripped only).
