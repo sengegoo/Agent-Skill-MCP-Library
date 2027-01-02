@@ -1,6 +1,6 @@
 {
   "version": "V0.3",
-  "build": "004",
+  "build": "005",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -74,7 +74,7 @@
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "8733da693cb20ddaf1a2d08e7eb0ad3c386ce13f3a3bd22e270126d01ab8ac89"
+      "sha256": "7777b415c447313e9c8ddd8193ea1c4e797342d52d4cc506145a07e9c9984a09"
     },
     {
       "path": "assets/preview.svg",
@@ -82,7 +82,7 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "476452355d3a6263fad29516ac92f952d6e595fae59a4ce54eaef47a88c7cfc7"
+      "sha256": "d10cfaf6d54d59ed99d53616075c2a8b9295104e05ce0b37b99d2c636b04f655"
     },
     {
       "path": "data/mcp.json",
@@ -98,11 +98,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "69e2d43ce5c20c6db8d188bc3ba12f28022230c5937102b477d029242e6eca21"
+      "sha256": "4eff3e574278e14ba73b745aa1c08c85b04c6226fd36f1fbe41efb64ed82185d"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "0dedd467a677ce7b45a440c47255b4cbb1f73c0ee7666ee61f7e0528cf83a7c4"
+      "sha256": "b6b650941501d4a56fb2c246c0975c53da37e2acfe5803f95cea2209c2237a14"
     },
     {
       "path": "docs/devices/android.md",
@@ -182,7 +182,7 @@
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "8733da693cb20ddaf1a2d08e7eb0ad3c386ce13f3a3bd22e270126d01ab8ac89"
+      "sha256": "7777b415c447313e9c8ddd8193ea1c4e797342d52d4cc506145a07e9c9984a09"
     },
     {
       "path": "skills/agent-skills-library/data/mcp.json",

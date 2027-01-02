@@ -1,5 +1,9 @@
 # Changelog
 
+## V0.3 build 005 - 2027-01-01
+
+- Full-parity dashboard: index/categories/memory/evolution/AI hub/install pack/MCP decisions/QA 14 checks (local equivalents, core stripped only).
+
 ## V0.3 build 004 - 2027-01-01
 - Retained-item fixes, original packaging otherwise unchanged:
   mobile tab bar fits Android Chrome widths (360/390/412) with no
