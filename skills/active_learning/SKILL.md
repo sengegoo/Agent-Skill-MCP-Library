@@ -1,3 +1,8 @@
+---
+name: active-learning
+description: Active learning loop: when stuck or facing an unfamiliar task, check memory and existing skills first, research official sources, confirm consequential changes with the user, trial on the real path, and sediment only user-accepted methods into reusable skills.
+---
+
 # Active Learning Loop
 
 Adapted 2026-12-16 from the muse-active-learning idea (github.com/shuo4476-ship-it/muse-active-learning, MIT). Written for agent environments; do not copy third-party skill text wholesale.

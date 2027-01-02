@@ -1,5 +1,19 @@
 # Changelog
 
+## V0.3 build 002 - 2027-01-01
+- 1:1 installable public edition: MCP database index now ships in
+  `data/mcp.json` (20 categories, same gates, flagged entries banned
+  and excluded); panel menu completed as Overview, MCP Database,
+  KPI, QA Gate and Settings with the five-line loop
+  (purification, learning, memory, defect review, evolution).
+- Own skills all installable: frontmatter added to active-learning,
+  defect-audit-loop and verify-space-repairs; sanitized
+  browser-control skill published; `scripts/install.sh` links every
+  own skill, never overwriting a real directory.
+- Count caliber stated: Top20 263 category entries (218 unique
+  repositories; cross-category duplicates repeat per category),
+  focus expansion 293 / 7 after the freshness quarantine.
+
 ## V0.3 build 001 - 2026-12-29
 - Renamed display name to **Agent Skill & MCP Library** (short: Skill & MCP)
   across the Space, developer/public repositories and docs; repository

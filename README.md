@@ -90,7 +90,7 @@ enable them only with my consent. See the repository README for how to install; 
 
 ## Highlights
 
-- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus a 293-entry focus expansion (7 categories, target 50 each) and IO's own saved skills index (82 skills-class / 246 saved).
+- **20 capability categories, Top 20 per category** — 263 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus a 293-entry focus expansion (7 categories, target 50 each) and the MCP database index in [data/mcp.json](data/mcp.json) (20 categories, same gates, flagged entries banned); counts are category entries — 263 Top20 entries cover 218 unique repositories, cross-category duplicates repeat per category and IO's own saved skills index (82 skills-class / 246 saved).
 - **Deployable to mainstream AI Agents** — native Skills directories, send-the-link, or prompt + script; see the deployment table below.
 - **Index only, never a mirror** — upstream links, copyright and licenses stay with original authors, review before installing.
 - **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry. See [Privacy & safety](#privacy).
@@ -209,6 +209,8 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 | [verify_space_repairs](skills/verify_space_repairs/SKILL.md) | After fixing a Space / interactive app, verify item by item along the user's actual usage path, reporting verified and unverified separately |
 | [active_learning](skills/active_learning/SKILL.md) | Active learning loop: when stuck, check memory and skills first, then GitHub / official docs, and distill methods into reusable skills |
 | [defect_audit_loop](skills/defect_audit_loop/SKILL.md) | Defect audit loop: discover → freeze acceptance criteria → fix → verify as a whole, recording every mistake in a pitfalls log |
+| [browser-control](skills/browser-control/SKILL.md) | Browser control discipline: verify account, prefer signed-in sessions, user handles numeric codes, read results back |
+| [agent-skills-library](skills/agent-skills-library/SKILL.md) | Main library skill: find and compare indexed skills and MCP servers across 20 categories |
 
 ## Core Rules
 

@@ -4,7 +4,7 @@
   "displayName": "Agent Skill & MCP Library",
   "shortName": "Skill & MCP",
   "version": "V0.3",
-  "build": "001",
+  "build": "002",
   "channel": "public",
   "license": "MIT",
   "licenseHolder": "AICodeX-Hub",
@@ -31,7 +31,9 @@
     "agentMatrix": "docs/AGENT-MATRIX.md",
     "devices": "docs/devices/iphone-ios.md",
     "skillDashboard": "skills/agent-skills-library/dashboard.html",
-    "skillData": "skills/agent-skills-library/data/top20.json"
+    "skillData": "skills/agent-skills-library/data/top20.json",
+    "mcpData": "data/mcp.json",
+    "skillMcpData": "skills/agent-skills-library/data/mcp.json"
   },
   "data": {
     "index": "data/top20.json",
@@ -82,6 +84,12 @@
       "route3AllStarred": 246,
       "quarantineCumulative": 39,
       "note": "Aggregate counts only; no personal usage data."
+    },
+    "mcp": {
+      "index": "data/mcp.json",
+      "entries": 439,
+      "categories": 20,
+      "gates": "stars>=1000 or official publisher; MIT/Apache-2.0; public source; active; flag=ban excluded"
     }
   },
   "agents": [

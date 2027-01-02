@@ -91,7 +91,7 @@ git clone https://github.com/sengegoo/Agent-Skill-MCP-Library && cd Agent-Skill-
 
 ## 亮点
 
-- **20 大能力分类、每类 Top20** — 从全 GitHub 精选 263 条明星技能（★≥1000、MIT/Apache-2.0、免费开源、安全审查），加上 IO 收藏索引（82 个技能类 / 246 个收藏）。
+- **20 大能力分类、每类 Top20** — 从全 GitHub 精选 263 条明星技能（★≥1000、MIT/Apache-2.0、免费开源、安全审查），加上重点扩库 293 条 / 7 分类、MCP 数据库索引 [data/mcp.json](../data/mcp.json)（20 分类、同门槛、标记即封禁）和 IO 收藏索引（82 个技能类 / 246 个收藏）；计数为分类条目，263 条覆盖 218 个唯一仓库，跨分类重复按分类计。
 - **可部署到主流 AI Agent** — 原生 Skills 目录、发仓库链接、提示词+脚本三档，见下方部署表。
 - **只索引、不镜像** — 上游链接，版权与许可证归原作者，安装前先审查。
 - **用户说了算** — 面板、同步、使用量跟踪均为可选、经同意才启用；不自动安装、无遥测。见[隐私与安全](#privacy)。
@@ -210,6 +210,8 @@ git clone https://github.com/sengegoo/Agent-Skill-MCP-Library && cd Agent-Skill-
 | [verify_space_repairs](../skills/verify_space_repairs/SKILL.md) | 修复 Space/交互应用后，按用户实际使用路径逐项验证，验证与未验证分开报告 |
 | [active_learning](../skills/active_learning/SKILL.md) | 主动学习闭环：卡住先查记忆与技能，再查 GitHub/官方文档，方法沉淀为可复用技能 |
 | [defect_audit_loop](../skills/defect_audit_loop/SKILL.md) | 缺陷审计闭环：发现→冻结验收标准→修复→整体验证，犯错即记入避坑记录 |
+| [browser-control](../skills/browser-control/SKILL.md) | 浏览器控制纪律：核对账号、优先已登录会话、数字码由用户本人操作、结果回读 |
+| [agent-skills-library](../skills/agent-skills-library/SKILL.md) | 主技能：跨 20 分类查找与比较索引的 Skills 与 MCP 服务器 |
 
 ## 核心规则（Core Rules）
 

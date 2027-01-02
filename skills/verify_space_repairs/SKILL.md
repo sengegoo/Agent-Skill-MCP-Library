@@ -1,3 +1,8 @@
+---
+name: verify-space-repairs
+description: Verify Space or interactive-app repairs on the user's actual usage path: restate each reported problem as pass/fail checks, exercise the exact controls, and report verified versus unverified separately before claiming done.
+---
+
 # Verify Space Repairs on the User Path
 
 ## Turn the report into acceptance checks

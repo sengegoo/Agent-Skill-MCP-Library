@@ -1,3 +1,8 @@
+---
+name: defect-audit-loop
+description: Defect audit and fixing loop: derive defects mechanically, freeze acceptance checks before fixing, repair root causes, and verify the frozen candidate as a whole with verified and unverified items reported separately.
+---
+
 # Defect Audit and Fixing Loop
 
 Adapted 2026-12-16 from the defect-discovery / defect-fixing-verification-loop ideas in muse-agent-operations-kit (github.com/Chisiki1/muse-agent-operations-kit, MIT). Complements `verify_space_repairs` (user-path acceptance) with a general code-audit procedure.

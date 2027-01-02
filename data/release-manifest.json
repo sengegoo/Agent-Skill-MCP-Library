@@ -1,11 +1,15 @@
 {
   "version": "V0.3",
-  "build": "001",
+  "build": "002",
   "channel": "public",
   "top20": {
     "total": 263,
     "categories": 20,
     "generatedAt": "2026-12-24T10:50:05.128874+00:00"
+  },
+  "mcp": {
+    "total": 439,
+    "generatedAt": "2027-01-02T00:34:53.802559+00:00"
   },
   "focusExpansion": {
     "total": 293,
@@ -62,15 +66,15 @@
     },
     {
       "path": "README.md",
-      "sha256": "c360dfc8bae9458e1fc8ded65157f56f29b3c0118c31d57e74f349062c5e49c0"
+      "sha256": "9b48f0904ec893310c0fe2888d490a7251f926d28100358bdef13c6628c89acc"
     },
     {
       "path": "SKILL.md",
-      "sha256": "c232386f95202c3c7ac38e73a99214750c1b280daa7b61a03c9c3f0adb310827"
+      "sha256": "dedd97d7210e84b5efa6fa897d33cefa25b2f407f140c093a8d88c0e9cbb7b02"
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "223aa259e1dcb0e8ebd5ba04240cb897a49c1458a35e66e9f249f14263f46485"
+      "sha256": "3ffc59d20e8f1d27617cd728669723f56fc00228fd97c3b3b02a57a720fb79fe"
     },
     {
       "path": "assets/preview.svg",
@@ -78,7 +82,11 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "df7ec2678e2c62bc364b2851117576fc22ff49573afdb151a7fe4f3e927966fe"
+      "sha256": "24ae660de9fdb33028fa2bf3e27993e7bbac72864629de6a55259ba7ba187d01"
+    },
+    {
+      "path": "data/mcp.json",
+      "sha256": "ded007c5567f75f2f6c4f5c54053de0ee617e121b3550bd8ac91eb683f8c2902"
     },
     {
       "path": "data/top20.json",
@@ -90,11 +98,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "43fe346be0320e08d9e8ed403b15e257cd183d5cc7c2a69bf93f5efe96a7c330"
+      "sha256": "77ec99b127a2a23fc879da584ab8ae32b80e300a8299ef1f2fa85f7051fe9ea4"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "1eb3411b7b9e7493cde44a8c15fa3553926651a3aa5619d05cea57287015bd4b"
+      "sha256": "0515a6947fca2063bfffb9b6157c0f63f511645e1db60238aab97d0bc509ea12"
     },
     {
       "path": "docs/devices/android.md",
@@ -154,11 +162,11 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "01b7ce294f162ab129af7dcf4c1f8effc055be003e84fc341d927aaae71572cc"
+      "sha256": "838fc91a8760f5f8be67a3c1bee5e62da1e41c3003ebfe73a3c13a7b0e07ad90"
     },
     {
       "path": "scripts/install.sh",
-      "sha256": "b2a021235f2d6bca5fe11350edef577e7a771344612afc5b1d76c9ca977dcf67"
+      "sha256": "c6487a683899d04bb52505c39344cd92bc92cb53a418d2dbd230ad4c22afcf2d"
     },
     {
       "path": "scripts/subscribe.sh",
@@ -166,27 +174,35 @@
     },
     {
       "path": "skills/active_learning/SKILL.md",
-      "sha256": "160c1404931af55aca4d9a51455b4dfc796fd88f52680bdc405efb17d484a450"
+      "sha256": "b0495f22889d088b61b1cb6a64c098eb2d49cf6389f903edfa4e68176c40c7e3"
     },
     {
       "path": "skills/agent-skills-library/SKILL.md",
-      "sha256": "d58d5e85cf5dbffc1f14191fae0fb350a9bdbc41df2b667b860fed4ad461133b"
+      "sha256": "7644bb19adeb4ca982432552d4f52c92f3a7c866ee2eb595110838f7815b7117"
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "223aa259e1dcb0e8ebd5ba04240cb897a49c1458a35e66e9f249f14263f46485"
+      "sha256": "3ffc59d20e8f1d27617cd728669723f56fc00228fd97c3b3b02a57a720fb79fe"
+    },
+    {
+      "path": "skills/agent-skills-library/data/mcp.json",
+      "sha256": "ded007c5567f75f2f6c4f5c54053de0ee617e121b3550bd8ac91eb683f8c2902"
     },
     {
       "path": "skills/agent-skills-library/data/top20.json",
       "sha256": "3a694374caf8e64584ac80505edc60627d3b878fb2f64cd53379767589d6c3aa"
     },
     {
+      "path": "skills/browser-control/SKILL.md",
+      "sha256": "03bd23c42f3b705474e617595f234e9c7393353b9fcc2326acd6a239e9e52287"
+    },
+    {
       "path": "skills/defect_audit_loop/SKILL.md",
-      "sha256": "e72026fc70cc0c37337340058e64e300f561f156b63fe8c82decfe9feba488cd"
+      "sha256": "bb6bbde3d4fac250a10e7976699fffd1dda949af08295f5519f27cbcddd9aac4"
     },
     {
       "path": "skills/verify_space_repairs/SKILL.md",
-      "sha256": "f92339ae57bf4fbe3233f21220026c52ff3628041bd88c55330fcebd2e6911fd"
+      "sha256": "c8015787c3cd2652994b099c347c5c92b67a25a61e42129668c0e1bd501ae9c5"
     }
   ]
 }
