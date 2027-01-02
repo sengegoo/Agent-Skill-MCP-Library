@@ -4,7 +4,7 @@
   "displayName": "Agent Skill & MCP Library",
   "shortName": "Skill & MCP",
   "version": "V0.3",
-  "build": "007",
+  "build": "008",
   "channel": "public",
   "license": "MIT",
   "licenseHolder": "AICodeX-Hub",
@@ -93,7 +93,7 @@
       "observation": 2018,
       "gates": "active stars>=1000, observation stars 100..999; MIT/Apache-2.0; public source; active within 24 months; flag=ban excluded and unlisted"
     },
-    "ownSkills": 14
+    "ownSkills": 15
   },
   "agents": [
     {

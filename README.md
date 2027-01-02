@@ -202,7 +202,7 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 - Before using a third-party skill, review its source, license, and actual behavior; code that modifies itself, auto-updates, or replaces the memory system is not installed directly — only its principles are borrowed and adapted into our own skills; high-risk items are not installed directly.
 - This library stores only the index, upstream links, and update status; it does not mirror third-party code (for both licensing and security).
 
-## Our own skills (skills/)
+## Our own skills (skills/, 15 + library entry)
 
 | Skill | Purpose |
 |---|---|
@@ -210,6 +210,17 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 | [active_learning](skills/active_learning/SKILL.md) | Active learning loop: when stuck, check memory and skills first, then GitHub / official docs, and distill methods into reusable skills |
 | [defect_audit_loop](skills/defect_audit_loop/SKILL.md) | Defect audit loop: discover → freeze acceptance criteria → fix → verify as a whole, recording every mistake in a pitfalls log |
 | [browser-control](skills/browser-control/SKILL.md) | Browser control discipline: verify account, prefer signed-in sessions, user handles numeric codes, read results back |
+| [character_video_direction](skills/character_video_direction/SKILL.md) | Character video direction: lock core character and reference roles, verify soul fit and frame quality |
+| [complete_handoff_reports](skills/complete_handoff_reports/SKILL.md) | Complete handoff reports: evidence, severity, exact next step, verified vs unverified |
+| [hard_lessons](skills/hard_lessons/SKILL.md) | Hard lessons checklist: negative scope, frozen denominator, exact eligibility/cost, code over metadata |
+| [info_access_official_routes](skills/info_access_official_routes/SKILL.md) | Info access via official public routes first, with ordered fallbacks and credibility labels |
+| [link_intake](skills/link_intake/SKILL.md) | Link intake: read, safety-audit, classify, annotate and file each link as its own reference |
+| [media_prompt_library](skills/media_prompt_library/SKILL.md) | Media prompt library: reference index of image/video prompt structures, adapted not copied |
+| [skill_scout](skills/skill_scout/SKILL.md) | Skill scout: discover, verify, security-screen (flag = ban), rank and report; no install without approval |
+| [skills_health_audit](skills/skills_health_audit/SKILL.md) | Skills health audit: read-only inventory of exposure, dangerous patterns, duplicates and stale skills |
+| [ui_design_system_router](skills/ui_design_system_router/SKILL.md) | UI design system router: one established design system per project, no mixing |
+| [video_frame_qa](skills/video_frame_qa/SKILL.md) | Video frame QA: frame-by-frame consistency, exposure, smoothness and dialogue checks |
+| [visual_structure_diagram](skills/visual_structure_diagram/SKILL.md) | Visual structure diagrams: N8N-style backbone diagram for every project, never text-only |
 | [agent-skills-library](skills/agent-skills-library/SKILL.md) | Main library skill: find and compare indexed skills and MCP servers across 20 categories |
 
 ## Core Rules

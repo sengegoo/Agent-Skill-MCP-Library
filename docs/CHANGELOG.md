@@ -1,5 +1,14 @@
 # Changelog
 
+## V0.3 build 008 - 2027-01-02
+
+- Audit fix: `hard_lessons` own skill now ships in `skills/` (it was
+  counted in the Space own-skills list but missing from the repos),
+  so own skills = 15 everywhere (manifest, README table, install).
+- README own-skills table lists all 15 own skills + library entry;
+  stale developer docs (version identity, MCP status, architecture
+  counts/names) corrected to current names and manifest counts.
+
 ## V0.3 build 007 - 2027-01-01
 
 - True 1:1 port: dashboard is the original panel client bundle

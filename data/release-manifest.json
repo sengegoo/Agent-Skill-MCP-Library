@@ -1,6 +1,6 @@
 {
   "version": "V0.3",
-  "build": "007",
+  "build": "008",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -66,7 +66,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "9b48f0904ec893310c0fe2888d490a7251f926d28100358bdef13c6628c89acc"
+      "sha256": "53a27a9c3639f5f2f12dbe3fc513840cd7df78060bf16146907f3c3af6bc0a0f"
     },
     {
       "path": "SKILL.md",
@@ -74,7 +74,7 @@
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "842df827cf2c82a41a0491af70fbbfbfc5318b8427bf956df2bc4845e6c3c507"
+      "sha256": "485af940b4e7eb10e96dec5fcc5cb0f7e9f79268c67bf4a592802f6c77836f6f"
     },
     {
       "path": "assets/preview.svg",
@@ -82,7 +82,7 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "5c00953af3f0cf4943d9294d4f0006a25ddff25b8df17fdb2484d999390fff35"
+      "sha256": "1177736cb03ad4885cb9e94f2caf343dc667ec61af195b4df9a1530556412262"
     },
     {
       "path": "data/mcp.json",
@@ -98,11 +98,11 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "66aebb28401c3e082055b3db8d503ad32b0e168f514ce1e34c94f68ca83b349b"
+      "sha256": "f6866b90600673239fb6689b637ff043258988c6d5ff20d699d809aab39c8453"
     },
     {
       "path": "docs/VERSION",
-      "sha256": "cd2825faea69945fea4670acefc92560eac2e85e530ec26601d6b0c8d93629df"
+      "sha256": "8b711d505bf5b24e44a34d0ec764adad4fc947ffb013f47e18d700b63c21aff3"
     },
     {
       "path": "docs/devices/android.md",
@@ -182,7 +182,7 @@
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "842df827cf2c82a41a0491af70fbbfbfc5318b8427bf956df2bc4845e6c3c507"
+      "sha256": "485af940b4e7eb10e96dec5fcc5cb0f7e9f79268c67bf4a592802f6c77836f6f"
     },
     {
       "path": "skills/agent-skills-library/data/mcp.json",
@@ -207,6 +207,10 @@
     {
       "path": "skills/defect_audit_loop/SKILL.md",
       "sha256": "bb6bbde3d4fac250a10e7976699fffd1dda949af08295f5519f27cbcddd9aac4"
+    },
+    {
+      "path": "skills/hard_lessons/SKILL.md",
+      "sha256": "9b452897c9821290f49b726262e863e36afd9c1c5346536a61eb930ad4d15a2d"
     },
     {
       "path": "skills/info_access_official_routes/SKILL.md",
