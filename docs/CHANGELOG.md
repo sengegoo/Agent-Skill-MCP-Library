@@ -1,5 +1,8 @@
 # Changelog
 
+## V0.3 build 010
+- Fix stale top version V0.1-001 (11 places) to V0.3-010; shim own-skills comment 14->15; index/dust caliber labels (dust=index+own, e.g. 505+15=520); QA warns honest labels (core stripped by design = pass).
+
 ## V0.3 build 009 - 2027-01-02
 
 - Fix dashboard footer i18n version (10 locales), own-skills registry now includes hard_lessons (15), MCP payload no longer truncates at 1500, setPinned accepts valid repositories outside the skills index.
