@@ -9,6 +9,10 @@
   labels and messages follow the selected language across all
   10 languages; Import/Export show a visible success or failure
   message that survives re-render.
+  Build labels unified to 004 (manifest, release manifest,
+  dashboard version); English tab labels wrap instead of
+  ellipsis truncation; backup placeholder follows language;
+  Export also downloads a JSON backup file.
 
 ## V0.3 build 003 - 2027-01-01
 - Packaging rebuilt to match the original panel 1:1 (public-safe):

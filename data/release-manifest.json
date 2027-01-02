@@ -1,6 +1,6 @@
 {
   "version": "V0.3",
-  "build": "003",
+  "build": "004",
   "channel": "public",
   "top20": {
     "total": 263,
@@ -74,7 +74,7 @@
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "ad2bdf389786ac119df8381413a0e8bcbfd5c32288aeff593d3918110cbc47f9"
+      "sha256": "8733da693cb20ddaf1a2d08e7eb0ad3c386ce13f3a3bd22e270126d01ab8ac89"
     },
     {
       "path": "assets/preview.svg",
@@ -82,7 +82,7 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "9c9281d03c6cf79d59b9ca564d1428660fe702023e67c3e1f1ddda8303bd7c9e"
+      "sha256": "476452355d3a6263fad29516ac92f952d6e595fae59a4ce54eaef47a88c7cfc7"
     },
     {
       "path": "data/mcp.json",
@@ -98,7 +98,7 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "2c2045ddf02873c41845ba4e823513064fbd7a33cee32bbd5e36336aa943b4ba"
+      "sha256": "69e2d43ce5c20c6db8d188bc3ba12f28022230c5937102b477d029242e6eca21"
     },
     {
       "path": "docs/VERSION",
@@ -182,7 +182,7 @@
     },
     {
       "path": "skills/agent-skills-library/dashboard.html",
-      "sha256": "ad2bdf389786ac119df8381413a0e8bcbfd5c32288aeff593d3918110cbc47f9"
+      "sha256": "8733da693cb20ddaf1a2d08e7eb0ad3c386ce13f3a3bd22e270126d01ab8ac89"
     },
     {
       "path": "skills/agent-skills-library/data/mcp.json",
